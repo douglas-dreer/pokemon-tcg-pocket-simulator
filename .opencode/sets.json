@@ -1,0 +1,211 @@
+{
+  "sets": [
+    {
+      "code": "A1",
+      "name": "Genetic Apex",
+      "series": "A",
+      "release": "2024-10-30",
+      "cards": 190,
+      "rarities": ["C", "U", "R", "RR", "EX"],
+      "packs": ["Mewtwo", "Pikachu", "Charizard"]
+    },
+    {
+      "code": "A1a",
+      "name": "Mythical Island",
+      "series": "A",
+      "release": "2024-12-17",
+      "cards": 70,
+      "rarities": ["C", "U", "R", "RR", "EX"],
+      "packs": []
+    },
+    {
+      "code": "A2",
+      "name": "Space",
+      "series": "A",
+      "release": "2025-02-26",
+      "cards": 170,
+      "rarities": ["C", "U", "R", "RR", "EX"],
+      "packs": ["Mewtwo", "Pikachu"]
+    },
+    {
+      "code": "A2a",
+      "name": "Spiral",
+      "series": "A",
+      "release": "2025-04-23",
+      "cards": 80,
+      "rarities": ["C", "U", "R", "RR", "EX"],
+      "packs": []
+    },
+    {
+      "code": "A2b",
+      "name": "Master Ball",
+      "series": "A",
+      "release": "2025-06-25",
+      "cards": 95,
+      "rarities": ["C", "U", "R", "RR", "EX"],
+      "packs": []
+    },
+    {
+      "code": "A3",
+      "name": "Legendary Heart",
+      "series": "A",
+      "release": "2025-08-28",
+      "cards": 190,
+      "rarities": ["C", "U", "R", "RR", "EX"],
+      "packs": ["Suicune", "Entei", "Raikou"]
+    },
+    {
+      "code": "A3a",
+      "name": "Entei/Suicune/Raikou",
+      "series": "A",
+      "release": "2025-10-29",
+      "cards": 80,
+      "rarities": ["C", "U", "R", "RR", "EX"],
+      "packs": []
+    },
+    {
+      "code": "A3b",
+      "name": "Legendary Heart Entei/Suicune/Raikou",
+      "series": "A",
+      "release": "2025-12-17",
+      "cards": 90,
+      "rarities": ["C", "U", "R", "RR", "EX"],
+      "packs": []
+    },
+    {
+      "code": "A4",
+      "name": "Promos",
+      "series": "A",
+      "release": "2026-01-28",
+      "cards": 190,
+      "rarities": ["C", "U", "R", "RR"],
+      "packs": []
+    },
+    {
+      "code": "A4a",
+      "name": "Paldean Wonders",
+      "series": "A",
+      "release": "2026-01-28",
+      "cards": 80,
+      "rarities": ["C", "U", "R", "RR", "EX"],
+      "packs": []
+    },
+    {
+      "code": "A4b",
+      "name": "Paldea Starters",
+      "series": "A",
+      "release": "2026-02-26",
+      "cards": 170,
+      "rarities": ["C", "U", "R", "RR", "EX"],
+      "packs": []
+    },
+    {
+      "code": "B1",
+      "name": "Main Set",
+      "series": "B",
+      "release": "2024-10-30",
+      "cards": 190,
+      "rarities": ["C", "U", "R", "RR", "EX"],
+      "packs": ["Mewtwo", "Pikachu", "Charizard"]
+    },
+    {
+      "code": "B1a",
+      "name": "Mythical Island",
+      "series": "B",
+      "release": "2024-12-17",
+      "cards": 80,
+      "rarities": ["C", "U", "R", "RR", "EX"],
+      "packs": []
+    },
+    {
+      "code": "B2",
+      "name": "Space-Time Smackdown",
+      "series": "B",
+      "release": "2025-01-15",
+      "cards": 190,
+      "rarities": ["C", "U", "R", "RR", "EX"],
+      "packs": ["Dialga", "Palkia"]
+    },
+    {
+      "code": "B2a",
+      "name": "Space-Time Smackdown",
+      "series": "B",
+      "release": "2025-03-26",
+      "cards": 100,
+      "rarities": ["C", "U", "R", "RR", "EX"],
+      "packs": []
+    },
+    {
+      "code": "B2b",
+      "name": "Mega Shine",
+      "series": "B",
+      "release": "2025-05-29",
+      "cards": 90,
+      "rarities": ["C", "U", "R", "RR", "EX"],
+      "packs": ["Mega Charizard", "Mega Blaziken", "Mega Altaria"]
+    },
+    {
+      "code": "PA",
+      "name": "Promo-A",
+      "series": "Promo",
+      "release": "2024-10-30",
+      "cards": 59,
+      "rarities": ["C", "U", "R", "RR", "EX"],
+      "packs": [],
+      "note": "Promotional cards from Shop, Events, Premium Missions"
+    },
+    {
+      "code": "PB",
+      "name": "Promo-B",
+      "series": "Promo",
+      "release": "2024-11-18",
+      "cards": 48,
+      "rarities": ["C", "U", "R", "RR", "EX"],
+      "packs": [],
+      "note": "Promotional cards from Drop Events, Wonder Pick"
+    }
+  ],
+  "rarities": {
+    "C": { "name": "Common", "symbol": "♦", "diamonds": 1 },
+    "U": { "name": "Uncommon", "symbol": "♦♦", "diamonds": 2 },
+    "R": { "name": "Rare", "symbol": "♦♦♦", "diamonds": 3 },
+    "RR": { "name": "Double Rare", "symbol": "★", "diamonds": 0 },
+    "EX": { "name": "EX", "symbol": "EX", "diamonds": 0 }
+  },
+  "cardTypes": {
+    "Pokemon": ["Basic", "Stage1", "Stage2"],
+    "Item": ["Item"],
+    "Supporter": ["Supporter"],
+    "Stadium": ["Stadium"],
+    "PokemonTool": ["Pokémon Tool"],
+    "EX": ["EX"],
+    "MegaEX": ["Mega EX"]
+  },
+  "energyTypes": [
+    "Grass",
+    "Fire",
+    "Water",
+    "Lightning",
+    "Psychic",
+    "Fighting",
+    "Darkness",
+    "Metal",
+    "Fairy",
+    "Dragon",
+    "Ice",
+    "Normal"
+  ],
+  "packs": {
+    "Mewtwo": { "set": "A1", "focus": "Psychic" },
+    "Pikachu": { "set": "A1", "focus": "Electric" },
+    "Charizard": { "set": "A1", "focus": "Fire" },
+    "Suicune": { "set": "A3", "focus": "Water" },
+    "Entei": { "set": "A3", "focus": "Fire" },
+    "Raikou": { "set": "A3", "focus": "Electric" },
+    "Dialga": { "set": "B2", "focus": "Metal" },
+    "Palkia": { "set": "B2", "focus": "Water" },
+    "Mega Charizard": { "set": "B2b", "focus": "Fire" },
+    "Mega Blaziken": { "set": "B2b", "focus": "Fire" },
+    "Mega Altaria": { "set": "B2b", "focus": "Dragon" }
+  }
+}

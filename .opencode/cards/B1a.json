@@ -1,0 +1,3163 @@
+[
+  {
+    "id": "B1a-001",
+    "localId": "001",
+    "name": "Bulbasaur",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "While it is young, it uses the nutrients that are\nstored in the seed on its back in order to grow.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass"
+        ],
+        "name": "Tackle",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-002",
+    "localId": "002",
+    "name": "Ivysaur",
+    "hp": 100,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Bulbasaur",
+    "description": "The more sunlight Ivysaur bathes in, the more\nstrength wells up within it, allowing the bud\non its back to grow larger.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass"
+        ],
+        "name": "Synthesis",
+        "effect": "Take 2 {G} Energy from your Energy Zone and attach it to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-003",
+    "localId": "003",
+    "name": "Venusaur",
+    "hp": 160,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Ivysaur",
+    "description": "A bewitching aroma wafts from its flower.\nThe fragrance becalms those engaged\nin a battle.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Poisonous Whip",
+        "effect": "Your opponent's Active Pokémon is now Poisoned.",
+        "damage": 90
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Three Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-004",
+    "localId": "004",
+    "name": "Mega Venusaur ex",
+    "hp": 240,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Ivysaur",
+    "description": "In order to support its flower, which has grown\nlarger due to Mega Evolution, its back and legs\nhave become stronger.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Critical Bloom",
+        "effect": "Your opponent's Active Pokémon is now Poisoned and Asleep.",
+        "damage": 120
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 4,
+    "rarity": "Four Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-005",
+    "localId": "005",
+    "name": "Spinarak",
+    "hp": 50,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Although the poison from its fangs isn't that\nstrong, it's potent enough to weaken prey that\ngets caught in its web.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass"
+        ],
+        "name": "Sting",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-006",
+    "localId": "006",
+    "name": "Ariados",
+    "hp": 90,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Spinarak",
+    "description": "It spews threads from its mouth to catch its\nprey. When night falls, it leaves its web to go\nhunt aggressively.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass"
+        ],
+        "name": "Pierce",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-007",
+    "localId": "007",
+    "name": "Sunkern",
+    "hp": 50,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It is very weak. Its only means of defense is to\nshake its leaves desperately at its attacker.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass"
+        ],
+        "name": "Seed Bomb",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-008",
+    "localId": "008",
+    "name": "Sunflora",
+    "hp": 100,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Sunkern",
+    "description": "Since it converts sunlight into energy, it is always\nlooking in the direction of the sun.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass"
+        ],
+        "name": "Quick-Grow Beam",
+        "effect": "If Quick-Grow Extract is in your discard pile, this attack does 30 more damage.",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-009",
+    "localId": "009",
+    "name": "Burmy",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "If its cloak is broken in battle, it quickly remakes\nthe cloak with materials nearby.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Hang Down",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-010",
+    "localId": "010",
+    "name": "Mothim",
+    "hp": 100,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Burmy",
+    "description": "It flutters around at night and steals honey from\nthe Combee hive.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Cutting Wind",
+        "damage": 70
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-011",
+    "localId": "011",
+    "name": "Charmander",
+    "hp": 60,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "From the time it is born, a flame burns at the tip\nof its tail. Its life would end if the flame were to\ngo out.",
+    "attacks": [
+      {
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "name": "Bite",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-012",
+    "localId": "012",
+    "name": "Charmeleon",
+    "hp": 80,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Charmander",
+    "description": "If it becomes agitated during battle, it spouts\nintense flames, incinerating its surroundings.",
+    "attacks": [
+      {
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "name": "Steady Firebreathing",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-013",
+    "localId": "013",
+    "name": "Charizard",
+    "hp": 150,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Charmeleon",
+    "description": "Its wings can carry this Pokémon close to an\naltitude of 4,600 feet. It blows out fire at very\nhigh temperatures.",
+    "attacks": [
+      {
+        "cost": [
+          "Fire",
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "name": "Inferno Onrush",
+        "effect": "This Pokémon also does 30 damage to itself.",
+        "damage": 150
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Three Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-014",
+    "localId": "014",
+    "name": "Mega Charizard Y ex",
+    "hp": 220,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Charmeleon",
+    "description": "Its bond with its Trainer is the source of\nits power. It boasts speed and maneuverability\ngreater than that of a jet.",
+    "attacks": [
+      {
+        "cost": [
+          "Fire",
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "name": "Crimson Dive",
+        "effect": "This Pokémon also does 50 damage to itself.",
+        "damage": 250
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Four Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-015",
+    "localId": "015",
+    "name": "Houndour",
+    "hp": 60,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It uses different kinds of cries for communicating\nwith others of its kind and for pursuing its prey.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Roar",
+        "effect": "Switch out your opponent's Active Pokémon to the Bench. (Your opponent chooses the new Active Pokémon.)"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-016",
+    "localId": "016",
+    "name": "Houndoom",
+    "hp": 90,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Houndour",
+    "description": "Upon hearing its eerie howls, other Pokémon get\nthe shivers and head straight back to their nests.",
+    "attacks": [
+      {
+        "cost": [
+          "Fire"
+        ],
+        "name": "Sharp Fang",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-017",
+    "localId": "017",
+    "name": "Squirtle",
+    "hp": 70,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "When it feels threatened, it draws its limbs inside\nits shell and sprays water from its mouth.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "name": "Tail Whap",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-018",
+    "localId": "018",
+    "name": "Wartortle",
+    "hp": 90,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Squirtle",
+    "description": "It cleverly controls its furry ears and tail to\nmaintain its balance while swimming.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "name": "Waterfall",
+        "damage": 60
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-019",
+    "localId": "019",
+    "name": "Blastoise",
+    "hp": 150,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Wartortle",
+    "description": "The rocket cannons on its shell fire jets of water\ncapable of punching holes through thick steel.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "name": "Double Splash",
+        "effect": "If this Pokémon has at least 2 extra {W} Energy attached, this attack also does 50 damage to 1 of your opponent's Benched Pokémon.",
+        "damage": 90
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Three Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-020",
+    "localId": "020",
+    "name": "Mega Blastoise ex",
+    "hp": 230,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Wartortle",
+    "description": "The cannon on its back is as powerful as a\ntank gun. Its tough legs and back enable it to\nwithstand the recoil from firing the cannon.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "name": "Triple Bombardment",
+        "effect": "If this Pokémon has at least 3 extra {W} Energy attached, this attack also does 50 damage to 2 of your opponent's Benched Pokémon.",
+        "damage": 130
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Four Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-021",
+    "localId": "021",
+    "name": "Basculin",
+    "hp": 80,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Anglers love the fight this Pokémon puts up on\nthe hook. And there are always more to catch—\nmany people release them into lakes illicitly.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "name": "Surprise Strike",
+        "effect": "If this Pokémon moved from your Bench to the Active Spot this turn, this attack does 40 more damage.",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-022",
+    "localId": "022",
+    "name": "Clauncher",
+    "hp": 60,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Clauncher's claws will regrow if they fall off.\nThe meat inside the claws is edible, but it has a\ndistinct flavor that doesn't appeal to all tastes.",
+    "attacks": [
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": "Water Gun",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-023",
+    "localId": "023",
+    "name": "Clawitzer",
+    "hp": 100,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Clauncher",
+    "description": "The cannonballs of seawater that Clawitzer\nlaunches from its claw are powerful enough to\npunch through tanker hulls.",
+    "attacks": [
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": "Aqua Shower",
+        "effect": "This attack does 20 damage to each of your opponent's Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-024",
+    "localId": "024",
+    "name": "Magnemite",
+    "hp": 50,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "The electromagnetic waves emitted by the units\nat the sides of its head expel antigravity, which\nallows it to float.",
+    "attacks": [
+      {
+        "cost": [
+          "Lightning"
+        ],
+        "name": "Electro Ball",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-025",
+    "localId": "025",
+    "name": "Magneton",
+    "hp": 80,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Magnemite",
+    "description": "Three Magnemite are linked by a strong magnetic\nforce. Earaches will occur if you get too close.",
+    "attacks": [
+      {
+        "cost": [
+          "Lightning"
+        ],
+        "name": "Spark",
+        "effect": "This attack also does 20 damage to 1 of your opponent's Benched Pokémon.",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-026",
+    "localId": "026",
+    "name": "Magnezone",
+    "hp": 150,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Magneton",
+    "description": "Exposure to a special magnetic field changed\nMagneton's molecular structure, turning it into\nMagnezone.",
+    "attacks": [
+      {
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Mirror Shot",
+        "effect": "During your opponent's next turn, if the Defending Pokémon tries to use an attack, your opponent flips a coin. If tails, that attack doesn't happen.",
+        "damage": 90
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Three Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-027",
+    "localId": "027",
+    "name": "Emolga",
+    "hp": 70,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "This Pokémon absolutely loves sweet berries.\nSometimes it stuffs its cheeks full of so much\nfood that it can't fly properly.",
+    "attacks": [
+      {
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "name": "Mach Bolt",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-028",
+    "localId": "028",
+    "name": "Helioptile",
+    "hp": 60,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "The sun powers this Pokémon's electricity\ngeneration. Interruption of that process\nstresses Helioptile to the point of weakness.",
+    "attacks": [
+      {
+        "cost": [
+          "Lightning"
+        ],
+        "name": "Thunder Shock",
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed.",
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-029",
+    "localId": "029",
+    "name": "Heliolisk",
+    "hp": 100,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Helioptile",
+    "description": "One Heliolisk basking in the sun with its frill\noutspread is all it would take to produce enough\nelectricity to power a city.",
+    "attacks": [
+      {
+        "cost": [
+          "Lightning",
+          "Lightning"
+        ],
+        "name": "Thunderbolt",
+        "effect": "Discard all Energy from this Pokémon.",
+        "damage": 120
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-030",
+    "localId": "030",
+    "name": "Misdreavus",
+    "hp": 50,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It loves to bite and yank people's hair from\nbehind without warning, just to see their\nshocked reactions.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic"
+        ],
+        "name": "Lead",
+        "effect": "Put a random Supporter card from your deck into your hand."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-031",
+    "localId": "031",
+    "name": "Mismagius",
+    "hp": 90,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Misdreavus",
+    "description": "Its cries sound like incantations to torment the\nfoe. It appears where you least expect it.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "name": "Stored Power",
+        "effect": "Move all {P} Energy from this Pokémon to 1 of your Benched Pokémon.",
+        "damage": 60
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-032",
+    "localId": "032",
+    "name": "Solosis",
+    "hp": 40,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Many say that the special liquid covering this\nPokémon's body would allow it to survive in\nthe vacuum of space.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic"
+        ],
+        "name": "Rollout",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-033",
+    "localId": "033",
+    "name": "Duosion",
+    "hp": 70,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Solosis",
+    "description": "Its brain has split into two, and the two\nhalves rarely think alike. Its actions are\nutterly unpredictable.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "name": "Psyshot",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-034",
+    "localId": "034",
+    "name": "Reuniclus",
+    "hp": 90,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Duosion",
+    "description": "It's said that drinking the liquid surrounding\nReuniclus grants wisdom. Problem is, the liquid is\nhighly toxic to anything besides Reuniclus itself.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Psypunch",
+        "damage": 90
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Three Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-035",
+    "localId": "035",
+    "name": "Spritzee",
+    "hp": 60,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "The scent its body gives off enraptures those\nwho smell it. Noble ladies had no shortage of\nlove for Spritzee.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic"
+        ],
+        "name": "Sweet Scent",
+        "effect": "Heal 20 damage from 1 of your Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-036",
+    "localId": "036",
+    "name": "Aromatisse",
+    "hp": 100,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Spritzee",
+    "description": "The scents Aromatisse can produce range from\nsweet smells that bolster allies to foul smells\nthat sap an opponent's will to fight.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "name": "Perfume Blast",
+        "effect": "During your opponent's next turn, attacks used by the Defending Pokémon cost 1 {C} more.",
+        "damage": 60
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-037",
+    "localId": "037",
+    "name": "Xerneas",
+    "hp": 120,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "When the horns on its head shine\nin seven colors, it is said to be\nsharing everlasting life.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "name": "Geoburst",
+        "effect": "This attack's damage is reduced by the amount of damage this Pokémon has on it.",
+        "damage": 120
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Three Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-038",
+    "localId": "038",
+    "name": "Onix",
+    "hp": 100,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It rapidly bores through the ground at 50 mph by\nsquirming and twisting its massive, rugged body.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Dig",
+        "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon.",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-039",
+    "localId": "039",
+    "name": "Makuhita",
+    "hp": 80,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It toughens up by slamming into thick trees\nover and over. It gains a sturdy body and\ndauntless spirit.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "name": "Strength",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-040",
+    "localId": "040",
+    "name": "Hariyama",
+    "hp": 120,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Makuhita",
+    "description": "It stomps on the ground to build power.\nIt can send a 10-ton truck flying with a\nstraight-arm punch.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting"
+        ],
+        "name": "Megaton Slap Push",
+        "damage": 90
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-041",
+    "localId": "041",
+    "name": "Nosepass",
+    "hp": 70,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "The magnet in Nosepass's nose provides an\nunerring compass, making it an excellent\npartner for Trainers going on a journey.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Rising Lunge",
+        "effect": "Flip a coin. If heads, this attack does 20 more damage.",
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-042",
+    "localId": "042",
+    "name": "Mega Lopunny ex",
+    "hp": 190,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Buneary",
+    "description": "It swings its ears like whips and strikes its\nenemies with them. It has an intensely\ncombative disposition.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "name": "Rapid Smashers",
+        "effect": "Flip 2 coins. This attack does 90 damage for each heads. Your opponent's Active Pokémon is now Confused.",
+        "damage": 90
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Four Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-043",
+    "localId": "043",
+    "name": "Mienfoo",
+    "hp": 50,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Though small, Mienfoo's temperament is fierce.\nAny creature that approaches Mienfoo carelessly\nwill be greeted with a flurry of graceful attacks.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting"
+        ],
+        "name": "Chop",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-044",
+    "localId": "044",
+    "name": "Mienshao",
+    "hp": 90,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Mienfoo",
+    "description": "Delivered at blinding speeds, kicks from this\nPokémon can shatter massive boulders into\ntiny pieces.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting"
+        ],
+        "name": "Low Sweep",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-045",
+    "localId": "045",
+    "name": "Grimer",
+    "hp": 80,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Appears in filthy areas. It thrives by sucking up\npolluted sludge that is pumped out of factories.",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness",
+          "Darkness"
+        ],
+        "name": "Sludge Bomb",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-046",
+    "localId": "046",
+    "name": "Muk",
+    "hp": 130,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Grimer",
+    "description": "They love to gather in smelly areas where sludge\naccumulates, making the stench around\nthem worse.",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Darkness"
+        ],
+        "name": "Gunk Shot",
+        "effect": "Your opponent's Active Pokémon is now Poisoned.",
+        "damage": 70
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-047",
+    "localId": "047",
+    "name": "Purrloin",
+    "hp": 60,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Opponents that get drawn in by its adorable\nbehavior come away with stinging scratches from\nits claws and stinging pride from its laughter.",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness"
+        ],
+        "name": "Trip Over",
+        "effect": "Flip a coin. If heads, this attack does 30 more damage.",
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-048",
+    "localId": "048",
+    "name": "Liepard",
+    "hp": 90,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Purrloin",
+    "description": "Don't be fooled by its gorgeous fur and elegant\nfigure. This is a moody and vicious Pokémon.",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness"
+        ],
+        "name": "Snatch and Flee",
+        "effect": "Your opponent reveals a random card from their hand and shuffles it into their deck. Shuffle this Pokémon into your deck.",
+        "damage": 60
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-049",
+    "localId": "049",
+    "name": "Trubbish",
+    "hp": 70,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Its favorite places are unsanitary ones. If you\nleave trash lying around, you could even find\none of these Pokémon living in your room.",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "name": "Drool",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-050",
+    "localId": "050",
+    "name": "Garbodor",
+    "hp": 130,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Trubbish",
+    "description": "This Pokémon eats trash, which turns into poison\ninside its body. The main component of the\npoison depends on what sort of trash was eaten.",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Colorless"
+        ],
+        "name": "Acid Spray",
+        "effect": "Flip a coin. If heads, discard a random Energy from your opponent's Active Pokémon.",
+        "damage": 70
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-051",
+    "localId": "051",
+    "name": "Steelix",
+    "hp": 150,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Onix",
+    "description": "It is thought its body transformed as a result of\niron accumulating internally from swallowing soil.",
+    "attacks": [
+      {
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Metal Defender",
+        "effect": "During your opponent's next turn, this Pokémon has no Weakness.",
+        "damage": 100
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 4,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-052",
+    "localId": "052",
+    "name": "Mega Steelix ex",
+    "hp": 220,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Onix",
+    "description": "To protect itself from opponents' attacks, it uses\nmagnetism to control pieces of its hard outer\nshell that have flaked off.",
+    "attacks": [
+      {
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Adamantine Rolling",
+        "effect": "During your opponent's next turn, this Pokémon takes  damage from attacks and has no Weakness.",
+        "damage": 120
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 4,
+    "rarity": "Four Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-053",
+    "localId": "053",
+    "name": "Probopass",
+    "hp": 130,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Nosepass",
+    "description": "It exudes strong magnetism from all over.\nIt controls three small units called Mini-Noses.",
+    "attacks": [
+      {
+        "cost": [
+          "Metal",
+          "Metal"
+        ],
+        "name": "Metallic Turbo",
+        "effect": "Take 2 {M} Energy from your Energy Zone and attach it to 1 of your Benched Pokémon.",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 4,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-054",
+    "localId": "054",
+    "name": "Genesect",
+    "hp": 110,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "This ancient bug Pokémon was altered by Team\nPlasma. They upgraded the cannon on its back.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Metal Blast",
+        "effect": "This attack does 20 more damage for each {M} Energy attached to this Pokémon.",
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Three Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-055",
+    "localId": "055",
+    "name": "Ditto",
+    "hp": 60,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It can freely recombine its own cellular structure\nto transform into other life-forms.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Copy a Friend",
+        "effect": "Choose 1 of your Benched Pokémon's attacks, except any Pokémon ex, and use it as this attack. If this Pokémon doesn't have the necessary Energy to use that attack, this attack does nothing."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-056",
+    "localId": "056",
+    "name": "Porygon",
+    "hp": 60,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "State-of-the-art technology was used to create\nPorygon. It was the first artificial Pokémon to be\ncreated via computer programming.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Stiffen",
+        "effect": "During your opponent's next turn, this Pokémon takes −20 damage from attacks."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-057",
+    "localId": "057",
+    "name": "Porygon2",
+    "hp": 90,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Porygon",
+    "description": "This is a Porygon that was updated with special\ndata. Porygon2 develops itself by learning about\nmany different subjects all on its own.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Speed Attack",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-058",
+    "localId": "058",
+    "name": "Porygon-Z",
+    "hp": 140,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Porygon2",
+    "description": "Porygon-Z had a program installed to allow it to\nmove between dimensions, but the program also\ncaused instability in Porygon-Z's behavior.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Cyberjack",
+        "effect": "This attack does 20 more damage for each Trainer card in your opponent's deck.",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Three Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-059",
+    "localId": "059",
+    "name": "Starly",
+    "hp": 60,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Because they are weak individually, they form\ngroups. However, they bicker if the group grows\ntoo big.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Call for Family",
+        "effect": "Put 1 random Starly from your deck onto your Bench."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-060",
+    "localId": "060",
+    "name": "Staravia",
+    "hp": 80,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Starly",
+    "description": "They maintain huge flocks, although fierce\nscuffles break out between various flocks.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Quick Attack",
+        "effect": "Flip a coin. If heads, this attack does 30 more damage.",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-061",
+    "localId": "061",
+    "name": "Staraptor",
+    "hp": 140,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Staravia",
+    "description": "It never stops attacking even if it is injured.\nIt fusses over the shape of its comb.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Hurricane Wing",
+        "effect": "Flip 4 coins. This attack does 50 damage for each heads.",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-062",
+    "localId": "062",
+    "name": "Buneary",
+    "hp": 60,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Buneary can attack by rolling up their ears and\nthen striking with the force created by unrolling\nthem. This attack becomes stronger with training.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Double Kick",
+        "effect": "Flip 2 coins. This attack does 20 damage for each heads.",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-063",
+    "localId": "063",
+    "name": "Lopunny",
+    "hp": 90,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Buneary",
+    "description": "Once hot seasons are over, Lopunny's coat will\nbe replaced with fur that holds a lot of insulating\nair in preparation for colder weather.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Double Kick",
+        "effect": "Flip 2 coins. This attack does 50 damage for each heads.",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-064",
+    "localId": "064",
+    "name": "Bouffalant",
+    "hp": 100,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "These Pokémon live in herds of about 20\nindividuals. Bouffalant that betray the herd will\nlose the hair on their heads for some reason.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Revenge",
+        "effect": "If any of your Pokémon were Knocked Out by damage from an attack during your opponent's last turn, this attack does 40 more damage.",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-065",
+    "localId": "065",
+    "name": "Furfrou",
+    "hp": 70,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Left alone, its fur will grow longer and longer,\nbut it will only allow someone it trusts to cut it.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Tackle",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-066",
+    "localId": "066",
+    "name": "Clemont's Backpack",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-067",
+    "localId": "067",
+    "name": "Quick-Grow Extract",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-068",
+    "localId": "068",
+    "name": "Clemont",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-069",
+    "localId": "069",
+    "name": "Serena",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "B1a-070",
+    "localId": "070",
+    "name": "Ariados",
+    "hp": 90,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Spinarak",
+    "description": "It spews threads from its mouth to catch its\nprey. When night falls, it leaves its web to go\nhunt aggressively.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass"
+        ],
+        "name": "Pierce",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Star",
+    "boosters": []
+  },
+  {
+    "id": "B1a-071",
+    "localId": "071",
+    "name": "Sunflora",
+    "hp": 100,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Sunkern",
+    "description": "Since it converts sunlight into energy, it is always\nlooking in the direction of the sun.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass"
+        ],
+        "name": "Quick-Grow Beam",
+        "effect": "If Quick-Grow Extract is in your discard pile, this attack does 30 more damage.",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Star",
+    "boosters": []
+  },
+  {
+    "id": "B1a-072",
+    "localId": "072",
+    "name": "Reuniclus",
+    "hp": 90,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Duosion",
+    "description": "It's said that drinking the liquid surrounding\nReuniclus grants wisdom. Problem is, the liquid is\nhighly toxic to anything besides Reuniclus itself.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Psypunch",
+        "damage": 90
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "One Star",
+    "boosters": []
+  },
+  {
+    "id": "B1a-073",
+    "localId": "073",
+    "name": "Xerneas",
+    "hp": 120,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "When the horns on its head shine\nin seven colors, it is said to be\nsharing everlasting life.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "name": "Geoburst",
+        "effect": "This attack's damage is reduced by the amount of damage this Pokémon has on it.",
+        "damage": 120
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Star",
+    "boosters": []
+  },
+  {
+    "id": "B1a-074",
+    "localId": "074",
+    "name": "Trubbish",
+    "hp": 70,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Its favorite places are unsanitary ones. If you\nleave trash lying around, you could even find\none of these Pokémon living in your room.",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "name": "Drool",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Star",
+    "boosters": []
+  },
+  {
+    "id": "B1a-075",
+    "localId": "075",
+    "name": "Buneary",
+    "hp": 60,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Buneary can attack by rolling up their ears and\nthen striking with the force created by unrolling\nthem. This attack becomes stronger with training.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Double Kick",
+        "effect": "Flip 2 coins. This attack does 20 damage for each heads.",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Star",
+    "boosters": []
+  },
+  {
+    "id": "B1a-076",
+    "localId": "076",
+    "name": "Mega Venusaur ex",
+    "hp": 240,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Ivysaur",
+    "description": "In order to support its flower, which has grown\nlarger due to Mega Evolution, its back and legs\nhave become stronger.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Critical Bloom",
+        "effect": "Your opponent's Active Pokémon is now Poisoned and Asleep.",
+        "damage": 120
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 4,
+    "rarity": "Two Star",
+    "boosters": []
+  },
+  {
+    "id": "B1a-077",
+    "localId": "077",
+    "name": "Mega Charizard Y ex",
+    "hp": 220,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Charmeleon",
+    "description": "Its bond with its Trainer is the source of\nits power. It boasts speed and maneuverability\ngreater than that of a jet.",
+    "attacks": [
+      {
+        "cost": [
+          "Fire",
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "name": "Crimson Dive",
+        "effect": "This Pokémon also does 50 damage to itself.",
+        "damage": 250
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Star",
+    "boosters": []
+  },
+  {
+    "id": "B1a-078",
+    "localId": "078",
+    "name": "Mega Blastoise ex",
+    "hp": 230,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Wartortle",
+    "description": "The cannon on its back is as powerful as a\ntank gun. Its tough legs and back enable it to\nwithstand the recoil from firing the cannon.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "name": "Triple Bombardment",
+        "effect": "If this Pokémon has at least 3 extra {W} Energy attached, this attack also does 50 damage to 2 of your opponent's Benched Pokémon.",
+        "damage": 130
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Two Star",
+    "boosters": []
+  },
+  {
+    "id": "B1a-079",
+    "localId": "079",
+    "name": "Mega Lopunny ex",
+    "hp": 190,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Buneary",
+    "description": "It swings its ears like whips and strikes its\nenemies with them. It has an intensely\ncombative disposition.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "name": "Rapid Smashers",
+        "effect": "Flip 2 coins. This attack does 90 damage for each heads. Your opponent's Active Pokémon is now Confused.",
+        "damage": 90
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Star",
+    "boosters": []
+  },
+  {
+    "id": "B1a-080",
+    "localId": "080",
+    "name": "Mega Steelix ex",
+    "hp": 220,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Onix",
+    "description": "To protect itself from opponents' attacks, it uses\nmagnetism to control pieces of its hard outer\nshell that have flaked off.",
+    "attacks": [
+      {
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Adamantine Rolling",
+        "effect": "During your opponent's next turn, this Pokémon takes  damage from attacks and has no Weakness.",
+        "damage": 120
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 4,
+    "rarity": "Two Star",
+    "boosters": []
+  },
+  {
+    "id": "B1a-081",
+    "localId": "081",
+    "name": "Clemont",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Star",
+    "boosters": []
+  },
+  {
+    "id": "B1a-082",
+    "localId": "082",
+    "name": "Serena",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Star",
+    "boosters": []
+  },
+  {
+    "id": "B1a-083",
+    "localId": "083",
+    "name": "Mega Venusaur ex",
+    "hp": 240,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Ivysaur",
+    "description": "In order to support its flower, which has grown\nlarger due to Mega Evolution, its back and legs\nhave become stronger.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Critical Bloom",
+        "effect": "Your opponent's Active Pokémon is now Poisoned and Asleep.",
+        "damage": 120
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 4,
+    "rarity": "Two Star",
+    "boosters": []
+  },
+  {
+    "id": "B1a-084",
+    "localId": "084",
+    "name": "Mega Blastoise ex",
+    "hp": 230,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Wartortle",
+    "description": "The cannon on its back is as powerful as a\ntank gun. Its tough legs and back enable it to\nwithstand the recoil from firing the cannon.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "name": "Triple Bombardment",
+        "effect": "If this Pokémon has at least 3 extra {W} Energy attached, this attack also does 50 damage to 2 of your opponent's Benched Pokémon.",
+        "damage": 130
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Two Star",
+    "boosters": []
+  },
+  {
+    "id": "B1a-085",
+    "localId": "085",
+    "name": "Mega Lopunny ex",
+    "hp": 190,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Buneary",
+    "description": "It swings its ears like whips and strikes its\nenemies with them. It has an intensely\ncombative disposition.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "name": "Rapid Smashers",
+        "effect": "Flip 2 coins. This attack does 90 damage for each heads. Your opponent's Active Pokémon is now Confused.",
+        "damage": 90
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Star",
+    "boosters": []
+  },
+  {
+    "id": "B1a-086",
+    "localId": "086",
+    "name": "Mega Steelix ex",
+    "hp": 220,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Onix",
+    "description": "To protect itself from opponents' attacks, it uses\nmagnetism to control pieces of its hard outer\nshell that have flaked off.",
+    "attacks": [
+      {
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Adamantine Rolling",
+        "effect": "During your opponent's next turn, this Pokémon takes  damage from attacks and has no Weakness.",
+        "damage": 120
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 4,
+    "rarity": "Two Star",
+    "boosters": []
+  },
+  {
+    "id": "B1a-087",
+    "localId": "087",
+    "name": "Mega Charizard Y ex",
+    "hp": 220,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Charmeleon",
+    "description": "Its bond with its Trainer is the source of\nits power. It boasts speed and maneuverability\ngreater than that of a jet.",
+    "attacks": [
+      {
+        "cost": [
+          "Fire",
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "name": "Crimson Dive",
+        "effect": "This Pokémon also does 50 damage to itself.",
+        "damage": 250
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Three Star",
+    "boosters": []
+  },
+  {
+    "id": "B1a-088",
+    "localId": "088",
+    "name": "Oddish",
+    "hp": 50,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "If exposed to moonlight, it starts to move.\nIt roams far and wide at night to scatter its seeds.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass"
+        ],
+        "name": "Poison Powder",
+        "effect": "Your opponent's Active Pokémon is now Poisoned.",
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Shiny",
+    "boosters": []
+  },
+  {
+    "id": "B1a-089",
+    "localId": "089",
+    "name": "Gloom",
+    "hp": 80,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Oddish",
+    "description": "Its pistils exude an incredibly foul odor.\nThe horrid stench can cause fainting at a distance\nof 1.25 miles.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "name": "Leaf Step",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Shiny",
+    "boosters": []
+  },
+  {
+    "id": "B1a-090",
+    "localId": "090",
+    "name": "Vileplume",
+    "hp": 140,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Gloom",
+    "description": "It has the world's largest petals. With every step,\nthe petals shake out heavy clouds of toxic pollen.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "name": "Soothing Scent",
+        "effect": "Your opponent's Active Pokémon is now Asleep.",
+        "damage": 80
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "One Shiny",
+    "boosters": []
+  },
+  {
+    "id": "B1a-091",
+    "localId": "091",
+    "name": "Charizard",
+    "hp": 150,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Charmeleon",
+    "description": "Its wings can carry this Pokémon close to an\naltitude of 4,600 feet. It blows out fire at very\nhigh temperatures.",
+    "attacks": [
+      {
+        "cost": [
+          "Fire",
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "name": "Inferno Onrush",
+        "effect": "This Pokémon also does 30 damage to itself.",
+        "damage": 150
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "One Shiny",
+    "boosters": []
+  },
+  {
+    "id": "B1a-092",
+    "localId": "092",
+    "name": "Shellder",
+    "hp": 70,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It is encased in a shell that is harder than diamond.\nInside, however, it is surprisingly tender.",
+    "attacks": [
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": "Tackle",
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Shiny",
+    "boosters": []
+  },
+  {
+    "id": "B1a-093",
+    "localId": "093",
+    "name": "Cloyster",
+    "hp": 110,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Shellder",
+    "description": "Cloyster that live in seas with harsh tidal currents\ngrow large, sharp spikes on their shells.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "name": "Guard Press",
+        "effect": "During your opponent's next turn, this Pokémon takes −20 damage from attacks.",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "One Shiny",
+    "boosters": []
+  },
+  {
+    "id": "B1a-094",
+    "localId": "094",
+    "name": "Sandshrew",
+    "hp": 60,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It burrows into the ground to create its nest. If\nhard stones impede its tunneling, it uses its sharp\nclaws to shatter them and then carries on digging.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting"
+        ],
+        "name": "Sand Spray",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Shiny",
+    "boosters": []
+  },
+  {
+    "id": "B1a-095",
+    "localId": "095",
+    "name": "Sandslash",
+    "hp": 90,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Sandshrew",
+    "description": "It climbs trees by hooking on with its sharp claws.\nSandslash shares the berries it gathers, dropping\nthem down to Sandshrew waiting below the tree.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting"
+        ],
+        "name": "Cut",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Shiny",
+    "boosters": []
+  },
+  {
+    "id": "B1a-096",
+    "localId": "096",
+    "name": "Type: Null",
+    "hp": 80,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "A Pokémon weapon developed for a specific\nmission, it went berserk during an experiment,\nso it was cryogenically frozen.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Quick Blow",
+        "effect": "Flip a coin. If heads, this attack does 20 more damage.",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Shiny",
+    "boosters": []
+  },
+  {
+    "id": "B1a-097",
+    "localId": "097",
+    "name": "Silvally",
+    "hp": 110,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Type: Null",
+    "description": "This is its form once it has awakened and\nevolved. Freed from its heavy mask, its speed is\ngreatly increased.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Brave Buddies",
+        "effect": "If you played a Supporter card from your hand during this turn, this attack does 50 more damage.",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Shiny",
+    "boosters": []
+  },
+  {
+    "id": "B1a-098",
+    "localId": "098",
+    "name": "Buzzwole ex",
+    "hp": 140,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Punch",
+        "damage": 30
+      },
+      {
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "name": "Big Beat",
+        "effect": "During your next turn, this Pokémon can't use Big Beat.",
+        "damage": 120
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Shiny",
+    "boosters": []
+  },
+  {
+    "id": "B1a-099",
+    "localId": "099",
+    "name": "Lunala ex",
+    "hp": 180,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Cosmoem",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Lunar Blast",
+        "damage": 100
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Shiny",
+    "boosters": []
+  },
+  {
+    "id": "B1a-100",
+    "localId": "100",
+    "name": "Guzzlord ex",
+    "hp": 170,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Grindcore",
+        "effect": "Flip a coin until you get tails. For each heads, discard a random Energy from your opponent's Active Pokémon.",
+        "damage": 30
+      },
+      {
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Darkness",
+          "Colorless"
+        ],
+        "name": "Tyrannical Hole",
+        "damage": 120
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 4,
+    "rarity": "Two Shiny",
+    "boosters": []
+  },
+  {
+    "id": "B1a-101",
+    "localId": "101",
+    "name": "Solgaleo ex",
+    "hp": 180,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Cosmoem",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Metal",
+          "Metal"
+        ],
+        "name": "Sol Breaker",
+        "effect": "This Pokémon also does 10 damage to itself.",
+        "damage": 120
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Shiny",
+    "boosters": []
+  },
+  {
+    "id": "B1a-102",
+    "localId": "102",
+    "name": "Aegislash",
+    "hp": 140,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Doublade",
+    "description": "Once upon a time, a king with an Aegislash\nreigned over the land. His Pokémon eventually\ndrained him of life, and his kingdom fell with him.",
+    "attacks": [
+      {
+        "cost": [
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Slicing Blade",
+        "damage": 70
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Crown",
+    "boosters": []
+  },
+  {
+    "id": "B1a-103",
+    "localId": "103",
+    "name": "Quick-Grow Extract",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Crown",
+    "boosters": []
+  }
+]

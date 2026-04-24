@@ -1,0 +1,7484 @@
+[
+  {
+    "id": "A2-001",
+    "localId": "001",
+    "name": "Oddish",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "If exposed to moonlight, it starts to move. It roams far and wide at night to scatter its seeds.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass"
+        ],
+        "name": "Blot",
+        "effect": "Heal 10 damage from this Pokémon.",
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-002",
+    "localId": "002",
+    "name": "Gloom",
+    "hp": 80,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Oddish",
+    "description": "Its pistils exude an incredibly foul odor. The horrid stench can cause fainting at a distance of 1.25 miles.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass"
+        ],
+        "name": "Razor Leaf",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-003",
+    "localId": "003",
+    "name": "Bellossom",
+    "hp": 130,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Gloom",
+    "description": "Plentiful in the tropics. When it dances, its petals rub together and make a pleasant ringing sound.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "name": "Leaf Step",
+        "damage": 80
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-004",
+    "localId": "004",
+    "name": "Tangela",
+    "hp": 70,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Hidden beneath a tangle of vines that grows nonstop even if the vines are torn off, this Pokémon's true appearance remains a mystery.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "name": "Vine Whip",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-005",
+    "localId": "005",
+    "name": "Tangrowth",
+    "hp": 130,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Tangela",
+    "description": "Tangrowth has two arms that it can extend as it pleases. Recent research has shown that these arms are, in fact, bundles of vines.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass",
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "name": "Mega Drain",
+        "effect": "Heal 30 damage from this Pokémon.",
+        "damage": 90
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-006",
+    "localId": "006",
+    "name": "Yanma",
+    "hp": 50,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Its eyes can see 360 degrees without moving its head. It won't miss prey—even those behind it.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Flap",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-007",
+    "localId": "007",
+    "name": "Yanmega ex",
+    "hp": 140,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Yanma",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Air Slash",
+        "effect": "Discard a random Energy from this Pokémon.",
+        "damage": 120
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Four Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-008",
+    "localId": "008",
+    "name": "Roselia",
+    "hp": 70,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Its flowers give off a relaxing fragrance. The stronger its aroma, the healthier the Roselia is.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass"
+        ],
+        "name": "Sting",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-009",
+    "localId": "009",
+    "name": "Roserade",
+    "hp": 100,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Roselia",
+    "description": "After captivating opponents with its sweet scent, it lashes them with its thorny whips.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "name": "Poisonous Whip",
+        "effect": "Your opponent's Active Pokémon is now Poisoned.",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-010",
+    "localId": "010",
+    "name": "Turtwig",
+    "hp": 80,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It uses its whole body to photosynthesize when exposed to sunlight. Its shell is made from hardened soil.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "name": "Bite",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-011",
+    "localId": "011",
+    "name": "Grotle",
+    "hp": 100,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Turtwig",
+    "description": "It lives along water in forests. In the daytime, it leaves the forest to sunbathe its treed shell.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "name": "Razor Leaf",
+        "damage": 60
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-012",
+    "localId": "012",
+    "name": "Torterra",
+    "hp": 160,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Grotle",
+    "description": "Ancient people imagined that beneath the ground dwelt a gigantic Torterra.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Frenzy Plant",
+        "effect": "During your next turn, this Pokémon can't use Frenzy Plant.",
+        "damage": 150
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 4,
+    "rarity": "Three Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-013",
+    "localId": "013",
+    "name": "Kricketot",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Its legs are short. Whenever it stumbles, its stiff antennae clack with a xylophone-like sound.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass"
+        ],
+        "name": "Bug Bite",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-014",
+    "localId": "014",
+    "name": "Kricketune",
+    "hp": 90,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Kricketot",
+    "description": "By allowing its cry to resonate in the hollow of its belly, it produces a captivating sound.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "name": "Entrancing Melody",
+        "effect": "Your opponent's Active Pokémon is now Confused.",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-015",
+    "localId": "015",
+    "name": "Burmy",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "To shelter itself from cold, wintry winds, it covers itself with a cloak made of twigs and leaves.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Tackle",
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-016",
+    "localId": "016",
+    "name": "Wormadam",
+    "hp": 120,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Burmy",
+    "description": "Its appearance changes depending on where it evolved. The materials on hand become a part of its body.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Leaf Cutter",
+        "effect": "Flip a coin. If heads, this attack does 30 more damage.",
+        "damage": "60+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-017",
+    "localId": "017",
+    "name": "Combee",
+    "hp": 50,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "At night, Combee sleep in a group of about a hundred, packed closely together in a lump.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Call for Family",
+        "effect": "Put 1 random Basic Pokémon from your deck onto your Bench."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-018",
+    "localId": "018",
+    "name": "Vespiquen",
+    "hp": 100,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Combee",
+    "description": "It houses its colony in cells in its body and releases various pheromones to make those grubs do its bidding.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "name": "Pierce",
+        "damage": 70
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-019",
+    "localId": "019",
+    "name": "Carnivine",
+    "hp": 90,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It attracts prey with its sweet-smelling saliva, then chomps down. It takes a whole day to eat prey.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "name": "Flog",
+        "effect": "Flip a coin. If heads, this attack does 50 more damage.",
+        "damage": "40+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-020",
+    "localId": "020",
+    "name": "Leafeon",
+    "hp": 90,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Eevee",
+    "description": "When you see Leafeon asleep in a patch of sunshine, you'll know it is using photosynthesis to produce clean air.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "name": "Leafy Cyclone",
+        "effect": "During your next turn, this Pokémon can't attack.",
+        "damage": 90
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Three Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-021",
+    "localId": "021",
+    "name": "Mow Rotom",
+    "hp": 80,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "The lawn mower is one of the household appliances that led to the development of the Rotom Dex.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "name": "Energy Cutoff",
+        "effect": "Flip a coin. If heads, discard a random Energy from your opponent's Active Pokémon.",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-022",
+    "localId": "022",
+    "name": "Shaymin",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It can dissolve toxins in the air to instantly transform ruined land into a lush field of flowers.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "name": "Flop",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Three Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-023",
+    "localId": "023",
+    "name": "Magmar",
+    "hp": 80,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Magmar dispatches its prey with fire. But it regrets this habit once it realizes that it has burned its intended prey to a charred crisp.",
+    "attacks": [
+      {
+        "cost": [
+          "Fire"
+        ],
+        "name": "Stoke",
+        "effect": "Take a {R} Energy from your Energy Zone and attach it to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-024",
+    "localId": "024",
+    "name": "Magmortar",
+    "hp": 130,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Magmar",
+    "description": "When Magmortar inhales deeply, the fire burning in its belly intensifies, rising in temperature to over 3,600 degrees Fahrenheit.",
+    "attacks": [
+      {
+        "cost": [
+          "Fire",
+          "Fire",
+          "Fire",
+          "Fire"
+        ],
+        "name": "Bursting Inferno",
+        "effect": "Your opponent's Active Pokémon is now Burned.",
+        "damage": 100
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Three Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-025",
+    "localId": "025",
+    "name": "Slugma",
+    "hp": 70,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "A common sight in volcanic areas, it slowly slithers around in a constant search for warm places.",
+    "attacks": [
+      {
+        "cost": [
+          "Fire"
+        ],
+        "name": "Flare",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-026",
+    "localId": "026",
+    "name": "Magcargo",
+    "hp": 120,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Slugma",
+    "description": "Its brittle shell occasionally spouts intense flames that circulate throughout its body.",
+    "attacks": [
+      {
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "name": "Searing Flame",
+        "effect": "Your opponent's Active Pokémon is now Burned.",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-027",
+    "localId": "027",
+    "name": "Chimchar",
+    "hp": 60,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Its fiery rear end is fueled by gas made in its belly. Even rain can't extinguish the fire.",
+    "attacks": [
+      {
+        "cost": [
+          "Fire"
+        ],
+        "name": "Scratch",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-028",
+    "localId": "028",
+    "name": "Monferno",
+    "hp": 80,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Chimchar",
+    "description": "It skillfully controls the intensity of the fire on its tail to keep its foes at an ideal distance.",
+    "attacks": [
+      {
+        "cost": [
+          "Fire"
+        ],
+        "name": "Fiery Punch",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-029",
+    "localId": "029",
+    "name": "Infernape ex",
+    "hp": 170,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Monferno",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Fire",
+          "Fire"
+        ],
+        "name": "Flare Blitz",
+        "effect": "Discard all {R} Energy from this Pokémon.",
+        "damage": 140
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 0,
+    "rarity": "Four Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-030",
+    "localId": "030",
+    "name": "Heat Rotom",
+    "hp": 80,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "If the convection microwave oven is not working properly, then the Rotom inhabiting it will become lethargic.",
+    "attacks": [
+      {
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "name": "Heat Breath",
+        "effect": "Flip a coin. If heads, this attack does 30 more damage.",
+        "damage": "30+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-031",
+    "localId": "031",
+    "name": "Swinub",
+    "hp": 60,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It rubs its snout on the ground to find and dig up food. It sometimes discovers hot springs.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "name": "Headbutt",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-032",
+    "localId": "032",
+    "name": "Piloswine",
+    "hp": 110,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Swinub",
+    "description": "If it charges at an enemy, the hairs on its back stand up straight. It is very sensitive to sound.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "name": "Hammer In",
+        "damage": 60
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-033",
+    "localId": "033",
+    "name": "Mamoswine",
+    "hp": 160,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Piloswine",
+    "description": "This Pokémon can be spotted in wall paintings from as far back as 10,000 years ago. For a while, it was thought to have gone extinct.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Frosty Flattening",
+        "damage": 120
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 4,
+    "rarity": "Three Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-034",
+    "localId": "034",
+    "name": "Regice",
+    "hp": 110,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "With cold air that can reach temperatures as low as −328 degrees Fahrenheit, Regice instantly freezes any creature that approaches it.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "name": "Frost Smash",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-035",
+    "localId": "035",
+    "name": "Piplup",
+    "hp": 60,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It doesn't like to be taken care of. It's difficult to bond with since it won't listen to its Trainer.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Nap",
+        "effect": "Heal 20 damage from this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-036",
+    "localId": "036",
+    "name": "Prinplup",
+    "hp": 90,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Piplup",
+    "description": "It lives alone, away from others. Apparently, every one of them believes it is the most important.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "name": "Surf",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-037",
+    "localId": "037",
+    "name": "Empoleon",
+    "hp": 150,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Prinplup",
+    "description": "It swims as fast as a jet boat. The edges of its wings are sharp and can slice apart drifting ice.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "name": "Aqua Jet",
+        "effect": "This attack also does 30 damage to 1 of your opponent's Benched Pokémon.",
+        "damage": 80
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Three Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-038",
+    "localId": "038",
+    "name": "Buizel",
+    "hp": 60,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It spins its two tails like a screw to propel itself through water. The tails also slice clinging seaweed.",
+    "attacks": [
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": "Water Gun",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-039",
+    "localId": "039",
+    "name": "Floatzel",
+    "hp": 90,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Buizel",
+    "description": "With its flotation sac inflated, it can carry people on its back. It deflates the sac before it dives.",
+    "attacks": [
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": "Jet Screw",
+        "effect": "Flip a coin. If heads, this attack does 30 more damage.",
+        "damage": "30+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-040",
+    "localId": "040",
+    "name": "Shellos",
+    "hp": 70,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It used to have a shell on its back long ago. This species is closely related to Pokémon like Shellder.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "name": "Mud-Slap",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-041",
+    "localId": "041",
+    "name": "Gastrodon",
+    "hp": 120,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Shellos",
+    "description": "They normally inhabit rocky seashores, but in times of continuous rain, they can sometimes be found in the mountains, far from the sea.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Muddy Water",
+        "effect": "This attack also does 20 damage to 1 of your opponent's Benched Pokémon.",
+        "damage": 60
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-042",
+    "localId": "042",
+    "name": "Finneon",
+    "hp": 50,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "The line running down its side can store sunlight. It shines vividly at night.",
+    "attacks": [
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": "Elegant Swim",
+        "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon.",
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-043",
+    "localId": "043",
+    "name": "Lumineon",
+    "hp": 90,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Finneon",
+    "description": "With its shining light, it lures its prey close. However, the light also happens to attract ferocious fish Pokémon—its natural predators.",
+    "attacks": [
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": "Waterfall",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-044",
+    "localId": "044",
+    "name": "Snover",
+    "hp": 70,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "During cold seasons, it migrates to the mountain's lower reaches. It returns to the snow-covered summit in the spring.",
+    "attacks": [
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": "Ice Shard",
+        "effect": "If your opponent's Active Pokémon is a {F} Pokémon, this attack does 30 more damage.",
+        "damage": "10+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-045",
+    "localId": "045",
+    "name": "Abomasnow",
+    "hp": 140,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Snover",
+    "description": "It lives a quiet life on mountains that are perpetually covered in snow. It hides itself by whipping up blizzards.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "name": "Frost Breath",
+        "damage": 120
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 4,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-046",
+    "localId": "046",
+    "name": "Glaceon",
+    "hp": 90,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Eevee",
+    "description": "It can control its body temperature at will. This enables it to freeze the moisture in the atmosphere, creating flurries of diamond dust.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "name": "Ice Beam",
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed.",
+        "damage": 60
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Three Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-047",
+    "localId": "047",
+    "name": "Wash Rotom",
+    "hp": 80,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "This Rotom has entered a washing machine. It nods with satisfaction after it floods the surrounding area.",
+    "attacks": [
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": "Wave Splash",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-048",
+    "localId": "048",
+    "name": "Frost Rotom",
+    "hp": 80,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "This Rotom has entered a refrigerator. It leaps around gleefully after it uses cold air to freeze the area around it.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "name": "Blizzard",
+        "effect": "This attack also does 10 damage to each of your opponent's Benched Pokémon.",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-049",
+    "localId": "049",
+    "name": "Palkia ex",
+    "hp": 150,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": "Slash",
+        "damage": 30
+      },
+      {
+        "cost": [
+          "Water",
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "name": "Dimensional Storm",
+        "effect": "Discard 3 {W} Energy from this Pokémon. This attack also does 20 damage to each of your opponent's Benched Pokémon.",
+        "damage": 150
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Four Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-050",
+    "localId": "050",
+    "name": "Manaphy",
+    "hp": 50,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It is born with a wondrous power that lets it bond with any kind of Pokémon.",
+    "attacks": [
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": "Oceanic Gift",
+        "effect": "Choose 2 of your Benched Pokémon. For each of those Pokémon, take a {W} Energy from your Energy Zone and attach it to that Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-051",
+    "localId": "051",
+    "name": "Magnemite",
+    "hp": 60,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "The electromagnetic waves emitted by the units at the sides of its head expel antigravity, which allows it to float.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Ram",
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-052",
+    "localId": "052",
+    "name": "Magneton",
+    "hp": 80,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Magnemite",
+    "description": "Three Magnemite are linked by a strong magnetic force. Earaches will occur if you get too close.",
+    "attacks": [
+      {
+        "cost": [
+          "Lightning",
+          "Lightning"
+        ],
+        "name": "Lightning Ball",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-053",
+    "localId": "053",
+    "name": "Magnezone",
+    "hp": 140,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Magneton",
+    "description": "As it zooms through the sky, this Pokémon seems to be receiving signals of unknown origin while transmitting signals of unknown purpose.",
+    "attacks": [
+      {
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Thunder Blast",
+        "effect": "Discard a {L} Energy from this Pokémon.",
+        "damage": 110
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Three Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-054",
+    "localId": "054",
+    "name": "Voltorb",
+    "hp": 60,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It rolls to move. If the ground is uneven, a sudden jolt from hitting a bump can cause it to explode.",
+    "attacks": [
+      {
+        "cost": [
+          "Lightning"
+        ],
+        "name": "Big Explosion",
+        "effect": "This Pokémon also does 10 damage to itself.",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-055",
+    "localId": "055",
+    "name": "Electrode",
+    "hp": 80,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Voltorb",
+    "description": "The more energy it charges up, the faster it gets. But this also makes it more likely to explode.",
+    "attacks": [
+      {
+        "cost": [
+          "Lightning"
+        ],
+        "name": "Rolling Attack",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-056",
+    "localId": "056",
+    "name": "Electabuzz",
+    "hp": 80,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Many power plants keep Ground-type Pokémon around as a defense against Electabuzz that come seeking electricity.",
+    "attacks": [
+      {
+        "cost": [
+          "Lightning"
+        ],
+        "name": "Charge",
+        "effect": "Take a {L} Energy from your Energy Zone and attach it to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-057",
+    "localId": "057",
+    "name": "Electivire",
+    "hp": 120,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Electabuzz",
+    "description": "The amount of electrical energy this Pokémon produces is proportional to the rate of its pulse. The voltage jumps while Electivire is battling.",
+    "attacks": [
+      {
+        "cost": [
+          "Lightning",
+          "Lightning"
+        ],
+        "name": "Exciting Voltage",
+        "effect": "If this Pokémon has at least 2 extra {L} Energy attached, this attack does 80 more damage.",
+        "damage": "40+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Three Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-058",
+    "localId": "058",
+    "name": "Shinx",
+    "hp": 60,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "The extension and contraction of its muscles generates electricity. It glows when in trouble.",
+    "attacks": [
+      {
+        "cost": [
+          "Lightning"
+        ],
+        "name": "Hide",
+        "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-059",
+    "localId": "059",
+    "name": "Luxio",
+    "hp": 90,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Shinx",
+    "description": "Strong electricity courses through the tips of its sharp claws. A light scratch causes fainting in foes.",
+    "attacks": [
+      {
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "name": "Electric Claws",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-060",
+    "localId": "060",
+    "name": "Luxray",
+    "hp": 130,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Luxio",
+    "description": "It can see clearly through walls to track down its prey and seek its lost young.",
+    "attacks": [
+      {
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Lightning"
+        ],
+        "name": "Volt Bolt",
+        "effect": "Discard all {L} Energy from this Pokémon. This attack does 120 damage to 1 of your opponent's Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 0,
+    "rarity": "Three Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-061",
+    "localId": "061",
+    "name": "Pachirisu ex",
+    "hp": 120,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Lightning",
+          "Lightning"
+        ],
+        "name": "Sparking Gadget",
+        "effect": "If this Pokémon has a Pokémon Tool attached, this attack does 40 more damage.",
+        "damage": "40+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Four Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-062",
+    "localId": "062",
+    "name": "Rotom",
+    "hp": 70,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Its electricity-like body can enter some kinds of machines and take control in order to make mischief.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Assault Laser",
+        "effect": "If your opponent's Active Pokémon has a Pokémon Tool attached, this attack does 30 more damage.",
+        "damage": "20+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-063",
+    "localId": "063",
+    "name": "Togepi",
+    "hp": 50,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "The shell seems to be filled with joy. It is said that it will share good luck when treated kindly.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic"
+        ],
+        "name": "Pound",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-064",
+    "localId": "064",
+    "name": "Togetic",
+    "hp": 80,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Togepi",
+    "description": "They say that it will appear before kindhearted, caring people and shower them with happiness.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic"
+        ],
+        "name": "Fairy Wind",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-065",
+    "localId": "065",
+    "name": "Togekiss",
+    "hp": 140,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Togetic",
+    "description": "These Pokémon are never seen anywhere near conflict or turmoil. In recent times, they've hardly been seen at all.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "name": "Overdrive Smash",
+        "effect": "During your next turn, this Pokémon's Overdrive Smash attack does +60 damage.",
+        "damage": 60
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Three Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-066",
+    "localId": "066",
+    "name": "Misdreavus",
+    "hp": 60,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "This Pokémon startles people in the middle of the night. It gathers fear as its energy.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic"
+        ],
+        "name": "Mumble",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-067",
+    "localId": "067",
+    "name": "Mismagius ex",
+    "hp": 140,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Misdreavus",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "name": "Magical Delusion",
+        "effect": "Your opponent's Active Pokémon is now Confused.",
+        "damage": 70
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Four Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-068",
+    "localId": "068",
+    "name": "Ralts",
+    "hp": 60,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "The horns on its head provide a strong power that enables it to sense people's emotions.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Teleport",
+        "effect": "Switch this Pokémon with 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-069",
+    "localId": "069",
+    "name": "Kirlia",
+    "hp": 80,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Ralts",
+    "description": "It has a psychic power that enables it to distort the space around it and see into the future.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Slap",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-070",
+    "localId": "070",
+    "name": "Duskull",
+    "hp": 60,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "If it finds bad children who won't listen to their parents, it will spirit them away—or so it's said.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic"
+        ],
+        "name": "Will-O-Wisp",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-071",
+    "localId": "071",
+    "name": "Dusclops",
+    "hp": 90,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Duskull",
+    "description": "It seeks drifting will-o'-the-wisps and sucks them into its empty body. What happens inside is a mystery.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Psypunch",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-072",
+    "localId": "072",
+    "name": "Dusknoir",
+    "hp": 130,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Dusclops",
+    "description": "At the bidding of transmissions from the spirit world, it steals people and Pokémon away. No one knows whether it has a will of its own.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Devour Soul",
+        "damage": 70
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Three Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-073",
+    "localId": "073",
+    "name": "Drifloon",
+    "hp": 50,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It is whispered that any child who mistakes Drifloon for a balloon and holds on to it could wind up missing.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic"
+        ],
+        "name": "Expand",
+        "effect": "During your opponent's next turn, this Pokémon takes −20 damage from attacks.",
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-074",
+    "localId": "074",
+    "name": "Drifblim",
+    "hp": 100,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Drifloon",
+    "description": "Some say this Pokémon is a collection of souls burdened with regrets, silently drifting through the dusk.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "name": "Balloon Strike",
+        "damage": 60
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-075",
+    "localId": "075",
+    "name": "Uxie",
+    "hp": 70,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Known as “The Being of Knowledge.” It is said\nthat it can wipe out the memory of those who see\nits eyes.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic"
+        ],
+        "name": "Mind Boost",
+        "effect": "Take a {P} Energy from your Energy Zone and attach it to Mesprit or Azelf.",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-076",
+    "localId": "076",
+    "name": "Mesprit",
+    "hp": 70,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Known as “The Being of Emotion.” It taught\nhumans the nobility of sorrow, pain, and joy.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Psychic"
+        ],
+        "name": "Supreme Blast",
+        "effect": "You can use this attack only if you have Uxie and Azelf on your Bench. Discard all Energy from this Pokémon.",
+        "damage": 160
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Three Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-077",
+    "localId": "077",
+    "name": "Azelf",
+    "hp": 70,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Known as “The Being of Willpower.” It sleeps at the\nbottom of a lake to keep the world in balance.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic"
+        ],
+        "name": "Psychic Arrow",
+        "effect": "This attack does 20 damage to 1 of your opponent's Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-078",
+    "localId": "078",
+    "name": "Giratina",
+    "hp": 120,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "This Pokémon is said to live in a world on the reverse side of ours, where common knowledge is distorted and strange.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "name": "Spooky Shot",
+        "damage": 70
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Three Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-079",
+    "localId": "079",
+    "name": "Cresselia",
+    "hp": 110,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Shiny particles are released from its wings like a veil. It is said to represent the crescent moon.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "name": "Moonlight Gain",
+        "effect": "Heal 20 damage from this Pokémon.",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Three Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-080",
+    "localId": "080",
+    "name": "Rhyhorn",
+    "hp": 80,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Strong, but not too bright, this Pokémon can shatter even a skyscraper with its charging tackles.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "name": "Horn Attack",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-081",
+    "localId": "081",
+    "name": "Rhydon",
+    "hp": 110,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Rhyhorn",
+    "description": "It begins walking on its hind legs after evolution. It can punch holes through boulders with its horn.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "name": "Wrack Down",
+        "damage": 70
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-082",
+    "localId": "082",
+    "name": "Rhyperior",
+    "hp": 160,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Rhydon",
+    "description": "It can load up to three projectiles per arm into the holes in its hands. What launches out of those holes could be either rocks or Roggenrola.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "name": "Mountain Swing",
+        "effect": "Discard the top 3 cards of your deck.",
+        "damage": 150
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 4,
+    "rarity": "Three Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-083",
+    "localId": "083",
+    "name": "Gligar",
+    "hp": 60,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It usually clings to cliffs. When it spots its prey, it spreads its wings and glides down to attack.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting"
+        ],
+        "name": "Pierce",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-084",
+    "localId": "084",
+    "name": "Gliscor",
+    "hp": 100,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Gligar",
+    "description": "It observes prey while hanging inverted from branches. When the chance presents itself, it swoops!",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting"
+        ],
+        "name": "Acrobatics",
+        "effect": "Flip 2 coins. This attack does 20 more damage for each heads.",
+        "damage": "20+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-085",
+    "localId": "085",
+    "name": "Hitmontop",
+    "hp": 80,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It launches kicks while spinning. If it spins at high speed, it may bore its way into the ground.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "name": "Spinning Attack",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-086",
+    "localId": "086",
+    "name": "Nosepass",
+    "hp": 70,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It moves less than an inch a year, but when it's in a jam, it will spin and drill down into the ground in a split second.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Ram",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-087",
+    "localId": "087",
+    "name": "Regirock",
+    "hp": 120,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Every bit of Regirock's body is made of stone. As parts of its body erode, this Pokémon sticks rocks to itself to repair what's been lost.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "name": "Boulder Crush",
+        "damage": 100
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-088",
+    "localId": "088",
+    "name": "Cranidos",
+    "hp": 90,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Skull Fossil",
+    "description": "A primeval Pokémon, it possesses a hard and sturdy skull, lacking any intelligence within.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting"
+        ],
+        "name": "Headbutt",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-089",
+    "localId": "089",
+    "name": "Rampardos",
+    "hp": 150,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Cranidos",
+    "description": "In ancient times, people would dig up fossils of this Pokémon and use its skull, which is harder than steel, to make helmets.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting"
+        ],
+        "name": "Head Smash",
+        "effect": "If your opponent's Pokémon is Knocked Out by damage from this attack, this Pokémon also does 50 damage to itself.",
+        "damage": 130
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Three Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-090",
+    "localId": "090",
+    "name": "Wormadam",
+    "hp": 120,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Burmy",
+    "description": "Its appearance changes depending on where it evolved. The materials on hand become a part of its body.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Land Crush",
+        "damage": 70
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-091",
+    "localId": "091",
+    "name": "Riolu",
+    "hp": 60,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "They communicate with one another using their auras. They are able to run all through the night.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting"
+        ],
+        "name": "Jab",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-092",
+    "localId": "092",
+    "name": "Lucario",
+    "hp": 100,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Riolu",
+    "description": "It's said that no foe can remain invisible to Lucario, since it can detect auras—even those of foes it could not otherwise see.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "name": "Submarine Blow",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Three Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-093",
+    "localId": "093",
+    "name": "Hippopotas",
+    "hp": 80,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It shuts its nostrils tight, then travels through sand as if walking. They form colonies of around 10.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "name": "Rolling Tackle",
+        "damage": 60
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-094",
+    "localId": "094",
+    "name": "Hippowdon",
+    "hp": 140,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Hippopotas",
+    "description": "It is surprisingly quick to anger. It holds its mouth agape as a display of its strength.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "name": "Earthen Press",
+        "damage": 120
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 4,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-095",
+    "localId": "095",
+    "name": "Gallade ex",
+    "hp": 170,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Kirlia",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "name": "Energized Blade",
+        "effect": "This attack does 20 more damage for each Energy attached to your opponent's Active Pokémon.",
+        "damage": "70+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Four Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-096",
+    "localId": "096",
+    "name": "Murkrow",
+    "hp": 60,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Feared and loathed by many, it is believed to bring misfortune to all those who see it at night.",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness"
+        ],
+        "name": "Peck",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-097",
+    "localId": "097",
+    "name": "Honchkrow",
+    "hp": 100,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Murkrow",
+    "description": "It is merciless by nature. It is said that it never forgives the mistakes of its Murkrow followers.",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness",
+          "Darkness"
+        ],
+        "name": "Skill Dive",
+        "effect": "This attack does 50 damage to 1 of your opponent's Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-098",
+    "localId": "098",
+    "name": "Sneasel",
+    "hp": 60,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "This cunning Pokémon hides under the cover of darkness, waiting to attack its prey.",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness"
+        ],
+        "name": "Double Scratch",
+        "effect": "Flip 2 coins. This attack does 20 damage for each heads.",
+        "damage": "20×"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-099",
+    "localId": "099",
+    "name": "Weavile ex",
+    "hp": 140,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Sneasel",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Darkness"
+        ],
+        "name": "Scratching Nails",
+        "effect": "If your opponent's Active Pokémon has damage on it, this attack does 40 more damage.",
+        "damage": "30+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Four Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-100",
+    "localId": "100",
+    "name": "Poochyena",
+    "hp": 60,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "A Pokémon with a persistent nature, it chases its chosen prey until the prey becomes exhausted.",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness"
+        ],
+        "name": "Bite",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-101",
+    "localId": "101",
+    "name": "Mightyena",
+    "hp": 90,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Poochyena",
+    "description": "It will always obey the commands of a skilled Trainer. Its behavior arises from its living in packs in ancient times.",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "name": "Darkness Fang",
+        "damage": 60
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-102",
+    "localId": "102",
+    "name": "Stunky",
+    "hp": 70,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It sprays a foul fluid from its rear. Its stench spreads over a mile radius, driving Pokémon away.",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness"
+        ],
+        "name": "Scratch",
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-103",
+    "localId": "103",
+    "name": "Skuntank",
+    "hp": 100,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Stunky",
+    "description": "It attacks by spraying a horribly smelly fluid from the tip of its tail. Attacks from above confound it.",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "name": "Poison Gas",
+        "effect": "Your opponent's Active Pokémon is now Poisoned.",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-104",
+    "localId": "104",
+    "name": "Spiritomb",
+    "hp": 80,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Its constant mischief and misdeeds resulted in it being bound to an Odd Keystone by a mysterious spell.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Swirling Disaster",
+        "effect": "This attack does 10 damage to each of your opponent's Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-105",
+    "localId": "105",
+    "name": "Skorupi",
+    "hp": 70,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "After burrowing into the sand, it waits patiently for prey to come near. This Pokémon and Sizzlipede share common descent.",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "name": "Pierce",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-106",
+    "localId": "106",
+    "name": "Drapion",
+    "hp": 120,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Skorupi",
+    "description": "Its poison is potent, but it rarely sees use. This Pokémon prefers to use physical force instead, going on rampages with its car-crushing strength.",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Darkness"
+        ],
+        "name": "Cross Poison",
+        "effect": "Flip 4 coins. This attack does 40 damage for each heads. If at least 2 of them are heads, your opponent's Active Pokémon is now Poisoned.",
+        "damage": "40×"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-107",
+    "localId": "107",
+    "name": "Croagunk",
+    "hp": 60,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Inflating its poison sacs, it fills the area with an odd sound and hits flinching opponents with a poison jab.",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness",
+          "Darkness"
+        ],
+        "name": "Group Beatdown",
+        "effect": "Flip a coin for each Pokémon you have in play. This attack does 20 damage for each heads.",
+        "damage": "20×"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-108",
+    "localId": "108",
+    "name": "Toxicroak",
+    "hp": 90,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Croagunk",
+    "description": "Swaying and dodging the attacks of its foes, it weaves its flexible body in close, then lunges out with its poisonous claws.",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness",
+          "Darkness"
+        ],
+        "name": "Group Beatdown",
+        "effect": "Flip a coin for each Pokémon you have in play. This attack does 40 damage for each heads.",
+        "damage": "40×"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-109",
+    "localId": "109",
+    "name": "Darkrai",
+    "hp": 110,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It chases people and Pokémon from its territory by causing them to experience deep, nightmarish slumbers.",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Colorless"
+        ],
+        "name": "Dark Void",
+        "effect": "Your opponent's Active Pokémon is now Asleep.",
+        "damage": 60
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Three Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-110",
+    "localId": "110",
+    "name": "Darkrai ex",
+    "hp": 140,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Colorless"
+        ],
+        "name": "Dark Prism",
+        "damage": 80
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Four Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-111",
+    "localId": "111",
+    "name": "Skarmory",
+    "hp": 80,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "People fashion swords from Skarmory's shed feathers, so this Pokémon is a popular element in heraldic designs.",
+    "attacks": [
+      {
+        "cost": [
+          "Metal"
+        ],
+        "name": "Metal Arms",
+        "effect": "If this Pokémon has a Pokémon Tool attached, this attack does 30 more damage.",
+        "damage": "20+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-112",
+    "localId": "112",
+    "name": "Registeel",
+    "hp": 110,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Registeel's body is made of a strange material that is flexible enough to stretch and shrink but also more durable than any metal.",
+    "attacks": [
+      {
+        "cost": [
+          "Metal",
+          "Metal",
+          "Metal"
+        ],
+        "name": "Metal Claw",
+        "damage": 90
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-113",
+    "localId": "113",
+    "name": "Shieldon",
+    "hp": 100,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Armor Fossil",
+    "description": "A mild-mannered, herbivorous Pokémon, it used its face to dig up tree roots to eat. The skin on its face was plenty tough.",
+    "attacks": [
+      {
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "name": "Headbutt",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-114",
+    "localId": "114",
+    "name": "Bastiodon",
+    "hp": 160,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Shieldon",
+    "description": "The bones of its face are huge and hard, so they were mistaken for its spine until after this Pokémon was successfully restored.",
+    "attacks": [
+      {
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "name": "Headbang",
+        "damage": 80
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 4,
+    "rarity": "Three Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-115",
+    "localId": "115",
+    "name": "Wormadam",
+    "hp": 110,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Burmy",
+    "description": "Its appearance changes depending on where it evolved. The materials on hand become a part of its body.",
+    "attacks": [
+      {
+        "cost": [
+          "Metal",
+          "Metal"
+        ],
+        "name": "Iron Head",
+        "effect": "Flip a coin until you get tails. This attack does 30 more damage for each heads.",
+        "damage": "50+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-116",
+    "localId": "116",
+    "name": "Bronzor",
+    "hp": 60,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Ancient people believed that the pattern on Bronzor's back contained a mysterious power.",
+    "attacks": [
+      {
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "name": "Tackle",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-117",
+    "localId": "117",
+    "name": "Bronzong",
+    "hp": 120,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Bronzor",
+    "description": "In ages past, this Pokémon was revered as a bringer of rain. It was found buried in the ground.",
+    "attacks": [
+      {
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "name": "Guard Press",
+        "effect": "During your opponent's next turn, this Pokémon takes −20 damage from attacks.",
+        "damage": 60
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-118",
+    "localId": "118",
+    "name": "Probopass",
+    "hp": 130,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Nosepass",
+    "description": "Although it can control its units known as Mini-Noses, they sometimes get lost and don't come back.",
+    "attacks": [
+      {
+        "cost": [
+          "Metal",
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "name": "Triple Nose",
+        "effect": "Flip 3 coins. This attack does 50 more damage for each heads.",
+        "damage": "30+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 4,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-119",
+    "localId": "119",
+    "name": "Dialga ex",
+    "hp": 150,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Metal",
+          "Metal"
+        ],
+        "name": "Metallic Turbo",
+        "effect": "Take 2 {M} Energy from your Energy Zone and attach it to 1 of your Benched Pokémon.",
+        "damage": 30
+      },
+      {
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Heavy Impact",
+        "damage": 100
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Four Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-120",
+    "localId": "120",
+    "name": "Heatran",
+    "hp": 120,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It dwells in volcanic caves. It digs in with its cross-shaped feet to crawl on ceilings and walls.",
+    "attacks": [
+      {
+        "cost": [
+          "Metal",
+          "Metal",
+          "Metal"
+        ],
+        "name": "Steel Tackle",
+        "effect": "This Pokémon also does 20 damage to itself.",
+        "damage": 110
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Three Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-121",
+    "localId": "121",
+    "name": "Gible",
+    "hp": 60,
+    "types": [
+      "Dragon"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It skulks in caves, and when prey or an enemy passes by, it leaps out and chomps them. The force of its attack sometimes chips its teeth.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Gnaw",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-122",
+    "localId": "122",
+    "name": "Gabite",
+    "hp": 90,
+    "types": [
+      "Dragon"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Gible",
+    "description": "In rare cases, it molts and sheds its scales. Medicine containing its scales as an ingredient will make a weary body feel invigorated.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Fighting"
+        ],
+        "name": "Slash",
+        "damage": 60
+      }
+    ],
+    "weaknesses": [],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-123",
+    "localId": "123",
+    "name": "Garchomp",
+    "hp": 140,
+    "types": [
+      "Dragon"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Gabite",
+    "description": "It is said that when one runs at high speed, its wings create blades of wind that can fell nearby trees.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Fighting"
+        ],
+        "name": "Dragon Claw",
+        "damage": 100
+      }
+    ],
+    "weaknesses": [],
+    "retreat": 1,
+    "rarity": "Three Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-124",
+    "localId": "124",
+    "name": "Lickitung",
+    "hp": 80,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "If this Pokémon's sticky saliva gets on you and you don't clean it off, an intense itch will set in. The itch won't go away, either.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Tongue Slap",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-125",
+    "localId": "125",
+    "name": "Lickilicky ex",
+    "hp": 160,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Lickitung",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Licking Fury",
+        "effect": "Flip a coin until you get tails. This attack does 40 more damage for each heads.",
+        "damage": "100+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 4,
+    "rarity": "Four Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-126",
+    "localId": "126",
+    "name": "Eevee",
+    "hp": 60,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Its ability to evolve into many forms allows it to adapt smoothly and perfectly to any environment.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Quick Attack",
+        "effect": "Flip a coin. If heads, this attack does 20 more damage.",
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-127",
+    "localId": "127",
+    "name": "Porygon",
+    "hp": 60,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "State-of-the-art technology was used to create Porygon. It was the first artificial Pokémon to be created via computer programming.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Beam",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-128",
+    "localId": "128",
+    "name": "Porygon2",
+    "hp": 80,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Porygon",
+    "description": "This is a Porygon that was updated with special data. Porygon2 develops itself by learning about many different subjects all on its own.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Sharpen",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-129",
+    "localId": "129",
+    "name": "Porygon-Z",
+    "hp": 140,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Porygon2",
+    "description": "Porygon-Z had a program installed to allow it to move between dimensions, but the program also caused instability in Porygon-Z's behavior.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Buggy Beam",
+        "effect": "Change the type of the next Energy that will be generated for your opponent to 1 of the following at random: {G}, {R}, {W}, {L}, {P}, {F}, {D}, or {M}.",
+        "damage": 80
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Three Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-130",
+    "localId": "130",
+    "name": "Aipom",
+    "hp": 60,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "As it did more and more with its tail, its hands became clumsy. It makes its nest high in the treetops.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Tail Jab",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-131",
+    "localId": "131",
+    "name": "Ambipom",
+    "hp": 90,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Aipom",
+    "description": "It uses its tails for everything. If it wraps both of its tails around you and gives you a squeeze, that's proof it really likes you.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Double Hit",
+        "effect": "Flip 2 coins. This attack does 40 damage for each heads.",
+        "damage": "40×"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-132",
+    "localId": "132",
+    "name": "Starly",
+    "hp": 50,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "They flock around mountains and fields, chasing after bug Pokémon. Their singing is noisy and annoying.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Pluck",
+        "effect": "Before doing damage, discard all Pokémon Tools from your opponent's Active Pokémon.",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-133",
+    "localId": "133",
+    "name": "Staravia",
+    "hp": 80,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Starly",
+    "description": "Recognizing their own weakness, they always live in a group. When alone, a Staravia cries noisily.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Wing Attack",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-134",
+    "localId": "134",
+    "name": "Staraptor",
+    "hp": 140,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Staravia",
+    "description": "When Staravia evolve into Staraptor, they leave the flock to live alone. They have sturdy wings.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Clutch",
+        "effect": "During your opponent's next turn, the Defending Pokémon can't retreat.",
+        "damage": 80
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-135",
+    "localId": "135",
+    "name": "Bidoof",
+    "hp": 60,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "With nerves of steel, nothing can perturb it. It is more agile and active than it appears.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Super Fang",
+        "effect": "Halve your opponent's Active Pokémon's remaining HP, rounded down."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-136",
+    "localId": "136",
+    "name": "Bibarel",
+    "hp": 110,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Bidoof",
+    "description": "It busily makes its nest with stacks of branches and roots it has cut up with its sharp incisors.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Rolling Tackle",
+        "damage": 60
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-137",
+    "localId": "137",
+    "name": "Buneary",
+    "hp": 60,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "If both of Buneary's ears are rolled up, something is wrong with its body or mind. It's a sure sign the Pokémon is in need of care.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Splash",
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-138",
+    "localId": "138",
+    "name": "Lopunny",
+    "hp": 90,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Buneary",
+    "description": "Lopunny is constantly monitoring its surroundings. If danger approaches, this Pokémon responds with superdestructive kicks.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Jump Kick",
+        "effect": "This attack also does 20 damage to 1 of your opponent's Benched Pokémon.",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-139",
+    "localId": "139",
+    "name": "Glameow",
+    "hp": 60,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It claws if displeased and purrs when affectionate. Its fickleness is very popular among some.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Pose",
+        "effect": "Flip a coin. If tails, this attack does nothing.",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-140",
+    "localId": "140",
+    "name": "Purugly",
+    "hp": 110,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Glameow",
+    "description": "It would claim another Pokémon's nest as its own if it finds a nest sufficiently comfortable.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Interrupt",
+        "effect": "Your opponent reveals their hand. Choose a card you find there and shuffle it into your opponent's deck.",
+        "damage": 60
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-141",
+    "localId": "141",
+    "name": "Chatot",
+    "hp": 70,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It mimics the cries of other Pokémon to trick them into thinking it's one of them. This way they won't attack it.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Fury Attack",
+        "effect": "Flip 3 coins. This attack does 20 damage for each heads.",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-142",
+    "localId": "142",
+    "name": "Fan Rotom",
+    "hp": 80,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "This Rotom has entered an electric fan. It smirks with satisfaction over a prank well pulled after it blows away everything around it.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Spin Storm",
+        "effect": "Flip a coin. If heads, put your opponent's Active Pokémon into their hand."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-143",
+    "localId": "143",
+    "name": "Regigigas",
+    "hp": 140,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It is said to have made Pokémon that look like itself from a special ice mountain, rocks, and magma.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Raging Hammer",
+        "effect": "This attack does more damage equal to the damage this Pokémon has on it.",
+        "damage": "50+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 4,
+    "rarity": "Three Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-144",
+    "localId": "144",
+    "name": "Skull Fossil",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-145",
+    "localId": "145",
+    "name": "Armor Fossil",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "One Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-146",
+    "localId": "146",
+    "name": "Pokémon Communication",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-147",
+    "localId": "147",
+    "name": "Giant Cape",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-148",
+    "localId": "148",
+    "name": "Rocky Helmet",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-149",
+    "localId": "149",
+    "name": "Lum Berry",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-150",
+    "localId": "150",
+    "name": "Cyrus",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-151",
+    "localId": "151",
+    "name": "Team Galactic Grunt",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-152",
+    "localId": "152",
+    "name": "Cynthia",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-153",
+    "localId": "153",
+    "name": "Volkner",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-154",
+    "localId": "154",
+    "name": "Dawn",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-155",
+    "localId": "155",
+    "name": "Mars",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Diamond",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-156",
+    "localId": "156",
+    "name": "Tangrowth",
+    "hp": 130,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Tangela",
+    "description": "Tangrowth has two arms that it can extend as it pleases. Recent research has shown that these arms are, in fact, bundles of vines.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass",
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "name": "Mega Drain",
+        "effect": "Heal 30 damage from this Pokémon.",
+        "damage": 90
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "One Star",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-157",
+    "localId": "157",
+    "name": "Combee",
+    "hp": 50,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "At night, Combee sleep in a group of about a hundred, packed closely together in a lump.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Call for Family",
+        "effect": "Put 1 random Basic Pokémon from your deck onto your Bench."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Star",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-158",
+    "localId": "158",
+    "name": "Carnivine",
+    "hp": 90,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It attracts prey with its sweet-smelling saliva, then chomps down. It takes a whole day to eat prey.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "name": "Flog",
+        "effect": "Flip a coin. If heads, this attack does 50 more damage.",
+        "damage": "40+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Star",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-159",
+    "localId": "159",
+    "name": "Shaymin",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It can dissolve toxins in the air to instantly transform ruined land into a lush field of flowers.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "name": "Flop",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Star",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-160",
+    "localId": "160",
+    "name": "Mamoswine",
+    "hp": 160,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Piloswine",
+    "description": "This Pokémon can be spotted in wall paintings from as far back as 10,000 years ago. For a while, it was thought to have gone extinct.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Frosty Flattening",
+        "damage": 120
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 4,
+    "rarity": "One Star",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-161",
+    "localId": "161",
+    "name": "Gastrodon",
+    "hp": 120,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Shellos",
+    "description": "They normally inhabit rocky seashores, but in times of continuous rain, they can sometimes be found in the mountains, far from the sea.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Muddy Water",
+        "effect": "This attack also does 20 damage to 1 of your opponent's Benched Pokémon.",
+        "damage": 60
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "One Star",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-162",
+    "localId": "162",
+    "name": "Manaphy",
+    "hp": 50,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It is born with a wondrous power that lets it bond with any kind of Pokémon.",
+    "attacks": [
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": "Oceanic Gift",
+        "effect": "Choose 2 of your Benched Pokémon. For each of those Pokémon, take a {W} Energy from your Energy Zone and attach it to that Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Star",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-163",
+    "localId": "163",
+    "name": "Shinx",
+    "hp": 60,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "The extension and contraction of its muscles generates electricity. It glows when in trouble.",
+    "attacks": [
+      {
+        "cost": [
+          "Lightning"
+        ],
+        "name": "Hide",
+        "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Star",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-164",
+    "localId": "164",
+    "name": "Rotom",
+    "hp": 70,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Its electricity-like body can enter some kinds of machines and take control in order to make mischief.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Assault Laser",
+        "effect": "If your opponent's Active Pokémon has a Pokémon Tool attached, this attack does 30 more damage.",
+        "damage": "20+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Star",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-165",
+    "localId": "165",
+    "name": "Drifloon",
+    "hp": 50,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It is whispered that any child who mistakes Drifloon for a balloon and holds on to it could wind up missing.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic"
+        ],
+        "name": "Expand",
+        "effect": "During your opponent's next turn, this Pokémon takes −20 damage from attacks.",
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Star",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-166",
+    "localId": "166",
+    "name": "Mesprit",
+    "hp": 70,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Known as “The Being of Emotion.” It taught\nhumans the nobility of sorrow, pain, and joy.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Psychic"
+        ],
+        "name": "Supreme Blast",
+        "effect": "You can use this attack only if you have Uxie and Azelf on your Bench. Discard all Energy from this Pokémon.",
+        "damage": 160
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Star",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-167",
+    "localId": "167",
+    "name": "Giratina",
+    "hp": 120,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "This Pokémon is said to live in a world on the reverse side of ours, where common knowledge is distorted and strange.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "name": "Spooky Shot",
+        "damage": 70
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "One Star",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-168",
+    "localId": "168",
+    "name": "Cresselia",
+    "hp": 110,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Shiny particles are released from its wings like a veil. It is said to represent the crescent moon.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "name": "Moonlight Gain",
+        "effect": "Heal 20 damage from this Pokémon.",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Star",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-169",
+    "localId": "169",
+    "name": "Rhyperior",
+    "hp": 160,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Rhydon",
+    "description": "It can load up to three projectiles per arm into the holes in its hands. What launches out of those holes could be either rocks or Roggenrola.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "name": "Mountain Swing",
+        "effect": "Discard the top 3 cards of your deck.",
+        "damage": 150
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 4,
+    "rarity": "One Star",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-170",
+    "localId": "170",
+    "name": "Lucario",
+    "hp": 100,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Riolu",
+    "description": "It's said that no foe can remain invisible to Lucario, since it can detect auras—even those of foes it could not otherwise see.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "name": "Submarine Blow",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Star",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-171",
+    "localId": "171",
+    "name": "Hippopotas",
+    "hp": 80,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It shuts its nostrils tight, then travels through sand as if walking. They form colonies of around 10.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "name": "Rolling Tackle",
+        "damage": 60
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "One Star",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-172",
+    "localId": "172",
+    "name": "Spiritomb",
+    "hp": 80,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Its constant mischief and misdeeds resulted in it being bound to an Odd Keystone by a mysterious spell.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Swirling Disaster",
+        "effect": "This attack does 10 damage to each of your opponent's Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Star",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-173",
+    "localId": "173",
+    "name": "Croagunk",
+    "hp": 60,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Inflating its poison sacs, it fills the area with an odd sound and hits flinching opponents with a poison jab.",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness",
+          "Darkness"
+        ],
+        "name": "Group Beatdown",
+        "effect": "Flip a coin for each Pokémon you have in play. This attack does 20 damage for each heads.",
+        "damage": "20×"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Star",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-174",
+    "localId": "174",
+    "name": "Heatran",
+    "hp": 120,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It dwells in volcanic caves. It digs in with its cross-shaped feet to crawl on ceilings and walls.",
+    "attacks": [
+      {
+        "cost": [
+          "Metal",
+          "Metal",
+          "Metal"
+        ],
+        "name": "Steel Tackle",
+        "effect": "This Pokémon also does 20 damage to itself.",
+        "damage": 110
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "One Star",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-175",
+    "localId": "175",
+    "name": "Garchomp",
+    "hp": 140,
+    "types": [
+      "Dragon"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Gabite",
+    "description": "It is said that when one runs at high speed, its wings create blades of wind that can fell nearby trees.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Fighting"
+        ],
+        "name": "Dragon Claw",
+        "damage": 100
+      }
+    ],
+    "weaknesses": [],
+    "retreat": 1,
+    "rarity": "One Star",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-176",
+    "localId": "176",
+    "name": "Staraptor",
+    "hp": 140,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Staravia",
+    "description": "When Staravia evolve into Staraptor, they leave the flock to live alone. They have sturdy wings.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Clutch",
+        "effect": "During your opponent's next turn, the Defending Pokémon can't retreat.",
+        "damage": 80
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Star",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-177",
+    "localId": "177",
+    "name": "Bidoof",
+    "hp": 60,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "With nerves of steel, nothing can perturb it. It is more agile and active than it appears.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Super Fang",
+        "effect": "Halve your opponent's Active Pokémon's remaining HP, rounded down."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Star",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-178",
+    "localId": "178",
+    "name": "Glameow",
+    "hp": 60,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It claws if displeased and purrs when affectionate. Its fickleness is very popular among some.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Pose",
+        "effect": "Flip a coin. If tails, this attack does nothing.",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Star",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-179",
+    "localId": "179",
+    "name": "Regigigas",
+    "hp": 140,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It is said to have made Pokémon that look like itself from a special ice mountain, rocks, and magma.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Raging Hammer",
+        "effect": "This attack does more damage equal to the damage this Pokémon has on it.",
+        "damage": "50+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 4,
+    "rarity": "One Star",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-180",
+    "localId": "180",
+    "name": "Yanmega ex",
+    "hp": 140,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Yanma",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Air Slash",
+        "effect": "Discard a random Energy from this Pokémon.",
+        "damage": 120
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Star",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-181",
+    "localId": "181",
+    "name": "Infernape ex",
+    "hp": 170,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Monferno",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Fire",
+          "Fire"
+        ],
+        "name": "Flare Blitz",
+        "effect": "Discard all {R} Energy from this Pokémon.",
+        "damage": 140
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 0,
+    "rarity": "Two Star",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-182",
+    "localId": "182",
+    "name": "Palkia ex",
+    "hp": 150,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": "Slash",
+        "damage": 30
+      },
+      {
+        "cost": [
+          "Water",
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "name": "Dimensional Storm",
+        "effect": "Discard 3 {W} Energy from this Pokémon. This attack also does 20 damage to each of your opponent's Benched Pokémon.",
+        "damage": 150
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Star",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-183",
+    "localId": "183",
+    "name": "Pachirisu ex",
+    "hp": 120,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Lightning",
+          "Lightning"
+        ],
+        "name": "Sparking Gadget",
+        "effect": "If this Pokémon has a Pokémon Tool attached, this attack does 40 more damage.",
+        "damage": "40+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Star",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-184",
+    "localId": "184",
+    "name": "Mismagius ex",
+    "hp": 140,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Misdreavus",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "name": "Magical Delusion",
+        "effect": "Your opponent's Active Pokémon is now Confused.",
+        "damage": 70
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Star",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-185",
+    "localId": "185",
+    "name": "Gallade ex",
+    "hp": 170,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Kirlia",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "name": "Energized Blade",
+        "effect": "This attack does 20 more damage for each Energy attached to your opponent's Active Pokémon.",
+        "damage": "70+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Star",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-186",
+    "localId": "186",
+    "name": "Weavile ex",
+    "hp": 140,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Sneasel",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Darkness"
+        ],
+        "name": "Scratching Nails",
+        "effect": "If your opponent's Active Pokémon has damage on it, this attack does 40 more damage.",
+        "damage": "30+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Star",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-187",
+    "localId": "187",
+    "name": "Darkrai ex",
+    "hp": 140,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Colorless"
+        ],
+        "name": "Dark Prism",
+        "damage": 80
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Star",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-188",
+    "localId": "188",
+    "name": "Dialga ex",
+    "hp": 150,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Metal",
+          "Metal"
+        ],
+        "name": "Metallic Turbo",
+        "effect": "Take 2 {M} Energy from your Energy Zone and attach it to 1 of your Benched Pokémon.",
+        "damage": 30
+      },
+      {
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Heavy Impact",
+        "damage": 100
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Star",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-189",
+    "localId": "189",
+    "name": "Lickilicky ex",
+    "hp": 160,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Lickitung",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Licking Fury",
+        "effect": "Flip a coin until you get tails. This attack does 40 more damage for each heads.",
+        "damage": "100+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 4,
+    "rarity": "Two Star",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-190",
+    "localId": "190",
+    "name": "Cyrus",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Star",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-191",
+    "localId": "191",
+    "name": "Team Galactic Grunt",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Star",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-192",
+    "localId": "192",
+    "name": "Cynthia",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Star",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-193",
+    "localId": "193",
+    "name": "Volkner",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Star",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-194",
+    "localId": "194",
+    "name": "Dawn",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Star",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-195",
+    "localId": "195",
+    "name": "Mars",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Star",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-196",
+    "localId": "196",
+    "name": "Yanmega ex",
+    "hp": 140,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Yanma",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Air Slash",
+        "effect": "Discard a random Energy from this Pokémon.",
+        "damage": 120
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Star",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-197",
+    "localId": "197",
+    "name": "Infernape ex",
+    "hp": 170,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Monferno",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Fire",
+          "Fire"
+        ],
+        "name": "Flare Blitz",
+        "effect": "Discard all {R} Energy from this Pokémon.",
+        "damage": 140
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 0,
+    "rarity": "Two Star",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-198",
+    "localId": "198",
+    "name": "Pachirisu ex",
+    "hp": 120,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Lightning",
+          "Lightning"
+        ],
+        "name": "Sparking Gadget",
+        "effect": "If this Pokémon has a Pokémon Tool attached, this attack does 40 more damage.",
+        "damage": "40+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Star",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-199",
+    "localId": "199",
+    "name": "Mismagius ex",
+    "hp": 140,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Misdreavus",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "name": "Magical Delusion",
+        "effect": "Your opponent's Active Pokémon is now Confused.",
+        "damage": 70
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Star",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-200",
+    "localId": "200",
+    "name": "Gallade ex",
+    "hp": 170,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Kirlia",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "name": "Energized Blade",
+        "effect": "This attack does 20 more damage for each Energy attached to your opponent's Active Pokémon.",
+        "damage": "70+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Star",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-201",
+    "localId": "201",
+    "name": "Weavile ex",
+    "hp": 140,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Sneasel",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Darkness"
+        ],
+        "name": "Scratching Nails",
+        "effect": "If your opponent's Active Pokémon has damage on it, this attack does 40 more damage.",
+        "damage": "30+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Star",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-202",
+    "localId": "202",
+    "name": "Darkrai ex",
+    "hp": 140,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Colorless"
+        ],
+        "name": "Dark Prism",
+        "damage": 80
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Star",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-203",
+    "localId": "203",
+    "name": "Lickilicky ex",
+    "hp": 160,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Lickitung",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Licking Fury",
+        "effect": "Flip a coin until you get tails. This attack does 40 more damage for each heads.",
+        "damage": "100+"
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 4,
+    "rarity": "Two Star",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-204",
+    "localId": "204",
+    "name": "Palkia ex",
+    "hp": 150,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": "Slash",
+        "damage": 30
+      },
+      {
+        "cost": [
+          "Water",
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "name": "Dimensional Storm",
+        "effect": "Discard 3 {W} Energy from this Pokémon. This attack also does 20 damage to each of your opponent's Benched Pokémon.",
+        "damage": 150
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Three Star",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      }
+    ]
+  },
+  {
+    "id": "A2-205",
+    "localId": "205",
+    "name": "Dialga ex",
+    "hp": 150,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Metal",
+          "Metal"
+        ],
+        "name": "Metallic Turbo",
+        "effect": "Take 2 {M} Energy from your Energy Zone and attach it to 1 of your Benched Pokémon.",
+        "damage": 30
+      },
+      {
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Heavy Impact",
+        "damage": 100
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Three Star",
+    "boosters": [
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-206",
+    "localId": "206",
+    "name": "Palkia ex",
+    "hp": 150,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": "Slash",
+        "damage": 30
+      },
+      {
+        "cost": [
+          "Water",
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "name": "Dimensional Storm",
+        "effect": "Discard 3 {W} Energy from this Pokémon. This attack also does 20 damage to each of your opponent's Benched Pokémon.",
+        "damage": 150
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Crown",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  },
+  {
+    "id": "A2-207",
+    "localId": "207",
+    "name": "Dialga ex",
+    "hp": 150,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Metal",
+          "Metal"
+        ],
+        "name": "Metallic Turbo",
+        "effect": "Take 2 {M} Energy from your Energy Zone and attach it to 1 of your Benched Pokémon.",
+        "damage": 30
+      },
+      {
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Heavy Impact",
+        "damage": 100
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Crown",
+    "boosters": [
+      {
+        "id": "boo_A2-palkia",
+        "name": "Palkia"
+      },
+      {
+        "id": "boo_A2-dialga",
+        "name": "Dialga"
+      }
+    ]
+  }
+]

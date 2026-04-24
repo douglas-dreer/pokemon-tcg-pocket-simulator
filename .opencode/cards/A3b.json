@@ -1,0 +1,3259 @@
+[
+  {
+    "id": "A3b-001",
+    "localId": "001",
+    "name": "Tropius",
+    "hp": 100,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It lives in tropical jungles. The bunch of fruit\naround its neck is delicious. The fruit grows\ntwice a year.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Cutting Wind",
+        "damage": 60
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-002",
+    "localId": "002",
+    "name": "Leafeon",
+    "hp": 90,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Eevee",
+    "description": "When you see Leafeon asleep in a patch of\nsunshine, you'll know it is using photosynthesis\nto produce clean air.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Leaf Blast",
+        "effect": "This attack does 20 more damage for each {G} Energy attached to this Pokémon.",
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Three Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-003",
+    "localId": "003",
+    "name": "Bounsweet",
+    "hp": 60,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Its sweat is sweet, like syrup made from boiled-down\nfruit. Because of this, Bounsweet was highly valued in\nthe past, when sweeteners were scarce.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Flop",
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-004",
+    "localId": "004",
+    "name": "Steenee",
+    "hp": 80,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Bounsweet",
+    "description": "Steenee spreads a sweet scent that\nmakes others feel invigorated. This same\nscent is popular for antiperspirants.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass"
+        ],
+        "name": "Leaf Step",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-005",
+    "localId": "005",
+    "name": "Tsareena",
+    "hp": 140,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Steenee",
+    "description": "This Pokémon is proud and aggressive. However, it is\nsaid that a Tsareena will instantly become calm if\nsomeone touches the crown on its calyx.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass"
+        ],
+        "name": "Kick Down",
+        "effect": "Your opponent reveals a random card from their hand and shuffles it into their deck.",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-006",
+    "localId": "006",
+    "name": "Applin",
+    "hp": 40,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It grows by eating the flesh of an apple.\nApplin uses its own body fluid to strengthen\nthe apple's skin and prevent it from rotting.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass"
+        ],
+        "name": "Ram",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-007",
+    "localId": "007",
+    "name": "Appletun",
+    "hp": 90,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Applin",
+    "description": "It feeds mainly on sweet apples. It will also eat\nsmall bug Pokémon that are attracted by its\nsweet nectar.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass"
+        ],
+        "name": "Sweets Relay",
+        "effect": "If 1 of your Pokémon used Sweets Relay during your last turn, this attack does 30 more damage.",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-008",
+    "localId": "008",
+    "name": "Flareon",
+    "hp": 110,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Eevee",
+    "description": "Inhaled air is carried to its flame sac, heated, and\nexhaled as fire that reaches over 3,000 degrees\nFahrenheit.",
+    "attacks": [
+      {
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "name": "Assisting Heater",
+        "effect": "Take a {R} Energy from your Energy Zone and attach it to 1 of your Benched Pokémon.",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Three Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-009",
+    "localId": "009",
+    "name": "Flareon ex",
+    "hp": 150,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Eevee",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "name": "Fire Spin",
+        "effect": "Discard 2 {R} Energy from this Pokémon.",
+        "damage": 130
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Four Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-010",
+    "localId": "010",
+    "name": "Torkoal",
+    "hp": 100,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It burns coal inside its shell for energy. It blows\nout black soot if it is endangered.",
+    "attacks": [
+      {
+        "cost": [
+          "Fire",
+          "Fire"
+        ],
+        "name": "Flamethrower",
+        "effect": "Discard a {R} Energy from this Pokémon.",
+        "damage": 70
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-011",
+    "localId": "011",
+    "name": "Litten",
+    "hp": 70,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "If you try too hard to get close to it, it won't\nopen up to you. Even if you do grow close,\ngiving it too much affection is still a no-no.",
+    "attacks": [
+      {
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "name": "Flare",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-012",
+    "localId": "012",
+    "name": "Torracat",
+    "hp": 80,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Litten",
+    "description": "Torracat will let its Trainer coddle it once they've\ngrown close, but it's a powerful, sharp-clawed\nPokémon, so its Trainer gets covered in scratches.",
+    "attacks": [
+      {
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "name": "Claw Slash",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-013",
+    "localId": "013",
+    "name": "Incineroar",
+    "hp": 150,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Torracat",
+    "description": "Although it's rough mannered and egotistical, it\nfinds beating down unworthy opponents boring.\nIt gets motivated for stronger opponents.",
+    "attacks": [
+      {
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "name": "Darkest Lariat",
+        "effect": "Flip 2 coins. This attack does 100 damage for each heads.",
+        "damage": 100
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-014",
+    "localId": "014",
+    "name": "Salandit",
+    "hp": 60,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It taunts its prey and lures them into narrow,\nrocky areas where it then sprays them with toxic\ngas to make them dizzy and take them down.",
+    "attacks": [
+      {
+        "cost": [
+          "Fire"
+        ],
+        "name": "Ember",
+        "effect": "Discard a {R} Energy from this Pokémon.",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-015",
+    "localId": "015",
+    "name": "Salazzle",
+    "hp": 90,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Salandit",
+    "description": "Salazzle makes its opponents light-headed with\npoisonous gas, then captivates them with alluring\nmovements to turn them into loyal servants.",
+    "attacks": [
+      {
+        "cost": [
+          "Fire"
+        ],
+        "name": "Combustion",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 0,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-016",
+    "localId": "016",
+    "name": "Vaporeon",
+    "hp": 120,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Eevee",
+    "description": "It lives close to water. Its long tail is ridged with\na fin, which is often mistaken for a mermaid's.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Hyper Whirlpool",
+        "effect": "Flip a coin until you get tails. For each heads, discard a random Energy from your opponent's Active Pokémon.",
+        "damage": 70
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Three Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-017",
+    "localId": "017",
+    "name": "Glaceon",
+    "hp": 100,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Eevee",
+    "description": "It can control its body temperature at will.\nThis enables it to freeze the moisture in the\natmosphere, creating flurries of diamond dust.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "name": "Ice Blade",
+        "effect": "This attack does 50 damage to 1 of your opponent's Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Three Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-018",
+    "localId": "018",
+    "name": "Vanillite",
+    "hp": 60,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Unable to survive in hot areas, it makes itself\ncomfortable by breathing out air cold enough to\ncause snow. It burrows into the snow to sleep.",
+    "attacks": [
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": "Sweets Relay",
+        "effect": "If 1 of your Pokémon used Sweets Relay during your last turn, this attack does 20 more damage.",
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-019",
+    "localId": "019",
+    "name": "Vanillish",
+    "hp": 80,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Vanillite",
+    "description": "By drinking pure water, it grows its icy body.\nThis Pokémon can be hard to find on days with\nwarm, sunny weather.",
+    "attacks": [
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": "Sweets Relay",
+        "effect": "If 1 of your Pokémon used Sweets Relay during your last turn, this attack does 20 more damage.",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-020",
+    "localId": "020",
+    "name": "Vanilluxe",
+    "hp": 140,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Vanillish",
+    "description": "When its anger reaches a breaking point, this\nPokémon unleashes a fierce blizzard that freezes\nevery creature around it, be they friend or foe.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "name": "Double Spin",
+        "effect": "Flip 2 coins. This attack does 80 damage for each heads.",
+        "damage": 80
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-021",
+    "localId": "021",
+    "name": "Alomomola",
+    "hp": 110,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It gently holds injured and weak Pokémon in its\nfins. Its special membrane heals their wounds.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Water Pulse",
+        "effect": "Your opponent's Active Pokémon is now Asleep.",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-022",
+    "localId": "022",
+    "name": "Popplio",
+    "hp": 70,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "The balloons it inflates with its nose grow\nlarger and larger as it practices day by day.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "name": "Watering",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-023",
+    "localId": "023",
+    "name": "Brionne",
+    "hp": 90,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Popplio",
+    "description": "It gets excited when it sees a dance it\ndoesn't know. This hard worker practices\ndiligently until it can learn that dance.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "name": "Water Gun",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-024",
+    "localId": "024",
+    "name": "Primarina ex",
+    "hp": 180,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Brionne",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": "Hydro Pump",
+        "effect": "If this Pokémon has at least 1 extra {W} Energy attached, this attack does 40 more damage.",
+        "damage": 40
+      },
+      {
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "name": "Sparkling Aria",
+        "effect": "Heal 20 damage from this Pokémon.",
+        "damage": 100
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Four Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-025",
+    "localId": "025",
+    "name": "Jolteon",
+    "hp": 90,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Eevee",
+    "description": "It concentrates the weak electric charges emitted\nby its cells and launches wicked lightning bolts.",
+    "attacks": [
+      {
+        "cost": [
+          "Lightning"
+        ],
+        "name": "Beginning Bolt",
+        "effect": "If this Pokémon evolved during this turn, this attack does 20 more damage.",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Three Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-026",
+    "localId": "026",
+    "name": "Joltik",
+    "hp": 40,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Joltik can be found clinging to other Pokémon.\nIt's soaking up static electricity because it can't\nproduce a charge on its own.",
+    "attacks": [
+      {
+        "cost": [
+          "Lightning"
+        ],
+        "name": "Jolt",
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed.",
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-027",
+    "localId": "027",
+    "name": "Galvantula",
+    "hp": 80,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Joltik",
+    "description": "It launches electrified fur from its abdomen as its\nmeans of attack. Opponents hit by the fur could\nbe in for three full days and nights of paralysis.",
+    "attacks": [
+      {
+        "cost": [
+          "Lightning",
+          "Lightning"
+        ],
+        "name": "Electric Shock",
+        "effect": "Discard all Energy attached to this Pokémon. Your opponent's Active Pokémon is now Paralyzed.",
+        "damage": 70
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 0,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-028",
+    "localId": "028",
+    "name": "Espeon",
+    "hp": 100,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Eevee",
+    "description": "The tip of its forked tail quivers when it is\npredicting its opponent's next move.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic"
+        ],
+        "name": "Energy Crush",
+        "effect": "This attack does 20 damage for each Energy attached to all of your opponent's Pokémon.",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Three Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-029",
+    "localId": "029",
+    "name": "Woobat",
+    "hp": 60,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "While inside a cave, if you look up and see lots\nof heart-shaped marks lining the walls, it's\nevidence that Woobat live there.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic"
+        ],
+        "name": "Gust",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-030",
+    "localId": "030",
+    "name": "Swoobat",
+    "hp": 100,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Woobat",
+    "description": "Emitting powerful sound waves tires it out.\nAfterward, it won't be able to fly for a\nlittle while.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic"
+        ],
+        "name": "Psyshot",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-031",
+    "localId": "031",
+    "name": "Swirlix",
+    "hp": 60,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It eats its own weight in sugar every day.\nIf it doesn't get enough sugar, it becomes\nincredibly grumpy.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Sweets Relay",
+        "effect": "If 1 of your Pokémon used Sweets Relay during your last turn, this attack does 20 more damage.",
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-032",
+    "localId": "032",
+    "name": "Slurpuff",
+    "hp": 120,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Swirlix",
+    "description": "By taking in a person's scent, it can sniff out their\nmental and physical condition. It's hoped that\nthis skill will have many medical applications.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Sweets Relay",
+        "effect": "If 1 of your Pokémon used Sweets Relay during your last turn, this attack does 60 more damage.",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-033",
+    "localId": "033",
+    "name": "Sylveon",
+    "hp": 90,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Eevee",
+    "description": "This Pokémon uses its ribbonlike feelers to send\na soothing aura into its opponents, erasing\ntheir hostility.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "name": "Evoharmony",
+        "effect": "This attack does 30 more damage for each Evolution Pokémon on your Bench.",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Three Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-034",
+    "localId": "034",
+    "name": "Sylveon ex",
+    "hp": 140,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Eevee",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "name": "Fairy Wind",
+        "damage": 70
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Four Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-035",
+    "localId": "035",
+    "name": "Mimikyu",
+    "hp": 70,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "This Pokémon lives in dark places untouched by\nsunlight. When it appears before humans, it hides\nitself under a cloth that resembles a Pikachu.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "name": "Try to Imitate",
+        "effect": "Flip a coin. If heads, choose 1 of your opponent's Active Pokémon's attacks and use it as this attack."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-036",
+    "localId": "036",
+    "name": "Milcery",
+    "hp": 50,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "This Pokémon was born from sweet-smelling\nparticles in the air. Its body is made of cream.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Sweets Relay",
+        "effect": "If 1 of your Pokémon used Sweets Relay during your last turn, this attack does 20 more damage.",
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-037",
+    "localId": "037",
+    "name": "Alcremie",
+    "hp": 80,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Milcery",
+    "description": "When it trusts a Trainer, it will treat them\nto berries it's decorated with cream.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Sweets Overload",
+        "effect": "This attack does 40 damage for each time your Pokémon used Sweets Relay during this game.",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-038",
+    "localId": "038",
+    "name": "Barboach",
+    "hp": 70,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Its two whiskers provide a sensitive radar. Even in\nmuddy waters, it can detect its prey's location.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "name": "Mud Shot",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-039",
+    "localId": "039",
+    "name": "Whiscash",
+    "hp": 130,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Barboach",
+    "description": "It is extremely protective of its territory. If any\nfoe approaches, it attacks using vicious tremors.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Earthquake",
+        "effect": "This attack also does 10 damage to each of your Benched Pokémon.",
+        "damage": 130
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 3,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-040",
+    "localId": "040",
+    "name": "Mienfoo",
+    "hp": 60,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "In one minute, a well-trained Mienfoo can chop\nwith its arms more than 100 times.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting"
+        ],
+        "name": "Kick Shot",
+        "effect": "Flip a coin. If tails, this attack does nothing.",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-041",
+    "localId": "041",
+    "name": "Mienshao",
+    "hp": 90,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Mienfoo",
+    "description": "When Mienshao comes across a truly challenging\nopponent, it will lighten itself by biting off the\nfur on its arms.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "name": "Low Kick",
+        "damage": 70
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-042",
+    "localId": "042",
+    "name": "Carbink",
+    "hp": 80,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "When beset by attackers, Carbink wipes them all\nout by firing high-energy beams from the gems\nembedded in its body.",
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "name": "Hard Roll",
+        "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon.",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-043",
+    "localId": "043",
+    "name": "Umbreon",
+    "hp": 100,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Eevee",
+    "description": "When exposed to the moon's aura, the rings on its\nbody glow faintly and it gains a mysterious power.",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness"
+        ],
+        "name": "Dark Binding",
+        "effect": "If the Defending Pokémon is a Basic Pokémon, it can't attack during your opponent's next turn.",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Three Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-044",
+    "localId": "044",
+    "name": "Sableye",
+    "hp": 70,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Materials from gems it has eaten float to the\nsurface of its body and can form an infinite\nnumber of patterns among individuals.",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness"
+        ],
+        "name": "Scratch",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-045",
+    "localId": "045",
+    "name": "Purrloin",
+    "hp": 60,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Opponents that get drawn in by its adorable\nbehavior come away with stinging scratches from\nits claws and stinging pride from its laughter.",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness"
+        ],
+        "name": "Playful Knockdown",
+        "effect": "Discard all Pokémon Tools from your opponent's Active Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-046",
+    "localId": "046",
+    "name": "Liepard",
+    "hp": 90,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Purrloin",
+    "description": "Don't be fooled by its gorgeous fur and elegant\nfigure. This is a moody and vicious Pokémon.",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness",
+          "Darkness"
+        ],
+        "name": "Slashing Claw",
+        "damage": 70
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-047",
+    "localId": "047",
+    "name": "Mawile",
+    "hp": 70,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It uses its docile-looking face to lull foes into\ncomplacency, then bites with its huge,\nrelentless jaws.",
+    "attacks": [
+      {
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "name": "Powerful Vise",
+        "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed.",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-048",
+    "localId": "048",
+    "name": "Togedemaru",
+    "hp": 80,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "With the long hairs on its back, this Pokémon\ntakes in electricity from other electric Pokémon.\nIt stores what it absorbs in an electric sac.",
+    "attacks": [
+      {
+        "cost": [
+          "Metal",
+          "Metal"
+        ],
+        "name": "Bristling Spikes",
+        "effect": "During your opponent's next turn, if this Pokémon is damaged by an attack, do 30 damage to the Attacking Pokémon.",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-049",
+    "localId": "049",
+    "name": "Meltan",
+    "hp": 60,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It dissolves and eats metal. Circulating liquid\nmetal within its body is how it generates energy.",
+    "attacks": [
+      {
+        "cost": [
+          "Metal"
+        ],
+        "name": "Headbutt",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-050",
+    "localId": "050",
+    "name": "Melmetal",
+    "hp": 140,
+    "types": [
+      "Metal"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Meltan",
+    "description": "At the end of its life-span, Melmetal will rust and\nfall apart. The small shards left behind will\neventually be reborn as Meltan.",
+    "attacks": [
+      {
+        "cost": [
+          "Metal",
+          "Metal",
+          "Metal"
+        ],
+        "name": "Mega Punch",
+        "damage": 90
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 4,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-051",
+    "localId": "051",
+    "name": "Dratini",
+    "hp": 60,
+    "types": [
+      "Dragon"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It sheds many layers of skin as it grows larger.\nDuring this process, it is protected by a rapid\nwaterfall.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Beat",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-052",
+    "localId": "052",
+    "name": "Dragonair",
+    "hp": 90,
+    "types": [
+      "Dragon"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Dratini",
+    "description": "They say that if it emits an aura from its whole\nbody, the weather will begin to change instantly.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Lightning"
+        ],
+        "name": "Waterfall",
+        "damage": 60
+      }
+    ],
+    "weaknesses": [],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-053",
+    "localId": "053",
+    "name": "Dragonite ex",
+    "hp": 180,
+    "types": [
+      "Dragon"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Dragonair",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Lightning",
+          "Colorless"
+        ],
+        "name": "Giga Impact",
+        "effect": "During your next turn, this Pokémon can't attack.",
+        "damage": 180
+      }
+    ],
+    "weaknesses": [],
+    "retreat": 2,
+    "rarity": "Four Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-054",
+    "localId": "054",
+    "name": "Drampa",
+    "hp": 100,
+    "types": [
+      "Dragon"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "The mountains it calls home are nearly two miles\nin height. On rare occasions, it descends to play\nwith the children living in the towns below.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Dragon Breath",
+        "effect": "Flip a coin. If tails, this attack does nothing. If heads, your opponent's Active Pokémon is now Paralyzed.",
+        "damage": 70
+      }
+    ],
+    "weaknesses": [],
+    "retreat": 2,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-055",
+    "localId": "055",
+    "name": "Eevee",
+    "hp": 60,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Its ability to evolve into many forms allows it to\nadapt smoothly and perfectly to any environment.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Collect",
+        "effect": "Draw a card."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-056",
+    "localId": "056",
+    "name": "Eevee ex",
+    "hp": 90,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Bite",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Four Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-057",
+    "localId": "057",
+    "name": "Snorlax ex",
+    "hp": 160,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Flop-Down Punch",
+        "effect": "This Pokémon is now Asleep.",
+        "damage": 130
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 4,
+    "rarity": "Four Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-058",
+    "localId": "058",
+    "name": "Aipom",
+    "hp": 60,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "As it did more and more with its tail, its hands\nbecame clumsy. It makes its nest high in\nthe treetops.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Double Hit",
+        "effect": "Flip 2 coins. This attack does 20 damage for each heads.",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-059",
+    "localId": "059",
+    "name": "Ambipom",
+    "hp": 90,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Aipom",
+    "description": "It uses its tails for everything. If it wraps both\nof its tails around you and gives you a squeeze,\nthat's proof it really likes you.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Corkscrew Punch",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-060",
+    "localId": "060",
+    "name": "Chatot",
+    "hp": 70,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It mimics the cries of other Pokémon to trick them\ninto thinking it's one of them. This way they won't\nattack it.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Tone-Deaf",
+        "effect": "Your opponent's Active Pokémon is now Confused.",
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-061",
+    "localId": "061",
+    "name": "Audino",
+    "hp": 90,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "This Pokémon has a kind heart. By touching with its feelers,\nAudino can gauge other creatures' feelings and physical conditions.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Do the Wave",
+        "effect": "This attack does 20 damage for each of your Benched Pokémon.",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-062",
+    "localId": "062",
+    "name": "Minccino",
+    "hp": 70,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "The way it brushes away grime with its tail\ncan be helpful when cleaning. But its focus on\nspotlessness can make cleaning more of a hassle.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Pound",
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-063",
+    "localId": "063",
+    "name": "Cinccino",
+    "hp": 90,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Minccino",
+    "description": "Its body secretes oil that this Pokémon spreads\nover its nest as a coating to protect it from dust.\nCinccino won't tolerate even a speck of the stuff.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Slap",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-064",
+    "localId": "064",
+    "name": "Skwovet",
+    "hp": 70,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It stores berries in its cheeks. When there are no\nberries to be found, Skwovet will stuff pebbles\ninto its cheeks to stave off its cravings.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Bite",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-065",
+    "localId": "065",
+    "name": "Greedent",
+    "hp": 120,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Skwovet",
+    "description": "This Pokémon makes off with heaps of fallen berries by wrapping\nthem in its tail, which is roughly twice the length of its body.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Enhanced Fang",
+        "effect": "If this Pokémon has a Pokémon Tool attached, this attack does 50 more damage.",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-066",
+    "localId": "066",
+    "name": "Eevee Bag",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-067",
+    "localId": "067",
+    "name": "Leftovers",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-068",
+    "localId": "068",
+    "name": "Hau",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-069",
+    "localId": "069",
+    "name": "Penny",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Diamond",
+    "boosters": []
+  },
+  {
+    "id": "A3b-070",
+    "localId": "070",
+    "name": "Leafeon",
+    "hp": 90,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Eevee",
+    "description": "When you see Leafeon asleep in a patch of\nsunshine, you'll know it is using photosynthesis\nto produce clean air.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Leaf Blast",
+        "effect": "This attack does 20 more damage for each {G} Energy attached to this Pokémon.",
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Star",
+    "boosters": []
+  },
+  {
+    "id": "A3b-071",
+    "localId": "071",
+    "name": "Flareon",
+    "hp": 110,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Eevee",
+    "description": "Inhaled air is carried to its flame sac, heated, and\nexhaled as fire that reaches over 3,000 degrees\nFahrenheit.",
+    "attacks": [
+      {
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "name": "Assisting Heater",
+        "effect": "Take a {R} Energy from your Energy Zone and attach it to 1 of your Benched Pokémon.",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Star",
+    "boosters": []
+  },
+  {
+    "id": "A3b-072",
+    "localId": "072",
+    "name": "Vaporeon",
+    "hp": 120,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Eevee",
+    "description": "It lives close to water. Its long tail is ridged with\na fin, which is often mistaken for a mermaid's.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Hyper Whirlpool",
+        "effect": "Flip a coin until you get tails. For each heads, discard a random Energy from your opponent's Active Pokémon.",
+        "damage": 70
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Star",
+    "boosters": []
+  },
+  {
+    "id": "A3b-073",
+    "localId": "073",
+    "name": "Glaceon",
+    "hp": 100,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Eevee",
+    "description": "It can control its body temperature at will.\nThis enables it to freeze the moisture in the\natmosphere, creating flurries of diamond dust.",
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "name": "Ice Blade",
+        "effect": "This attack does 50 damage to 1 of your opponent's Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Star",
+    "boosters": []
+  },
+  {
+    "id": "A3b-074",
+    "localId": "074",
+    "name": "Jolteon",
+    "hp": 90,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Eevee",
+    "description": "It concentrates the weak electric charges emitted\nby its cells and launches wicked lightning bolts.",
+    "attacks": [
+      {
+        "cost": [
+          "Lightning"
+        ],
+        "name": "Beginning Bolt",
+        "effect": "If this Pokémon evolved during this turn, this attack does 20 more damage.",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Star",
+    "boosters": []
+  },
+  {
+    "id": "A3b-075",
+    "localId": "075",
+    "name": "Espeon",
+    "hp": 100,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Eevee",
+    "description": "The tip of its forked tail quivers when it is\npredicting its opponent's next move.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic"
+        ],
+        "name": "Energy Crush",
+        "effect": "This attack does 20 damage for each Energy attached to all of your opponent's Pokémon.",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Star",
+    "boosters": []
+  },
+  {
+    "id": "A3b-076",
+    "localId": "076",
+    "name": "Sylveon",
+    "hp": 90,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Eevee",
+    "description": "This Pokémon uses its ribbonlike feelers to send\na soothing aura into its opponents, erasing\ntheir hostility.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "name": "Evoharmony",
+        "effect": "This attack does 30 more damage for each Evolution Pokémon on your Bench.",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Star",
+    "boosters": []
+  },
+  {
+    "id": "A3b-077",
+    "localId": "077",
+    "name": "Umbreon",
+    "hp": 100,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Eevee",
+    "description": "When exposed to the moon's aura, the rings on its\nbody glow faintly and it gains a mysterious power.",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness"
+        ],
+        "name": "Dark Binding",
+        "effect": "If the Defending Pokémon is a Basic Pokémon, it can't attack during your opponent's next turn.",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Star",
+    "boosters": []
+  },
+  {
+    "id": "A3b-078",
+    "localId": "078",
+    "name": "Eevee",
+    "hp": 60,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "Its ability to evolve into many forms allows it to\nadapt smoothly and perfectly to any environment.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Collect",
+        "effect": "Draw a card."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Star",
+    "boosters": []
+  },
+  {
+    "id": "A3b-079",
+    "localId": "079",
+    "name": "Flareon ex",
+    "hp": 150,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Eevee",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "name": "Fire Spin",
+        "effect": "Discard 2 {R} Energy from this Pokémon.",
+        "damage": 130
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Star",
+    "boosters": []
+  },
+  {
+    "id": "A3b-080",
+    "localId": "080",
+    "name": "Primarina ex",
+    "hp": 180,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Brionne",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": "Hydro Pump",
+        "effect": "If this Pokémon has at least 1 extra {W} Energy attached, this attack does 40 more damage.",
+        "damage": 40
+      },
+      {
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "name": "Sparkling Aria",
+        "effect": "Heal 20 damage from this Pokémon.",
+        "damage": 100
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Star",
+    "boosters": []
+  },
+  {
+    "id": "A3b-081",
+    "localId": "081",
+    "name": "Sylveon ex",
+    "hp": 140,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Eevee",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "name": "Fairy Wind",
+        "damage": 70
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Star",
+    "boosters": []
+  },
+  {
+    "id": "A3b-082",
+    "localId": "082",
+    "name": "Dragonite ex",
+    "hp": 180,
+    "types": [
+      "Dragon"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Dragonair",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Lightning",
+          "Colorless"
+        ],
+        "name": "Giga Impact",
+        "effect": "During your next turn, this Pokémon can't attack.",
+        "damage": 180
+      }
+    ],
+    "weaknesses": [],
+    "retreat": 2,
+    "rarity": "Two Star",
+    "boosters": []
+  },
+  {
+    "id": "A3b-083",
+    "localId": "083",
+    "name": "Eevee ex",
+    "hp": 90,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Bite",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Star",
+    "boosters": []
+  },
+  {
+    "id": "A3b-084",
+    "localId": "084",
+    "name": "Snorlax ex",
+    "hp": 160,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Flop-Down Punch",
+        "effect": "This Pokémon is now Asleep.",
+        "damage": 130
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 4,
+    "rarity": "Two Star",
+    "boosters": []
+  },
+  {
+    "id": "A3b-085",
+    "localId": "085",
+    "name": "Hau",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Star",
+    "boosters": []
+  },
+  {
+    "id": "A3b-086",
+    "localId": "086",
+    "name": "Penny",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Two Star",
+    "boosters": []
+  },
+  {
+    "id": "A3b-087",
+    "localId": "087",
+    "name": "Flareon ex",
+    "hp": 150,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Eevee",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "name": "Fire Spin",
+        "effect": "Discard 2 {R} Energy from this Pokémon.",
+        "damage": 130
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Star",
+    "boosters": []
+  },
+  {
+    "id": "A3b-088",
+    "localId": "088",
+    "name": "Primarina ex",
+    "hp": 180,
+    "types": [
+      "Water"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Brionne",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": "Hydro Pump",
+        "effect": "If this Pokémon has at least 1 extra {W} Energy attached, this attack does 40 more damage.",
+        "damage": 40
+      },
+      {
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "name": "Sparkling Aria",
+        "effect": "Heal 20 damage from this Pokémon.",
+        "damage": 100
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Star",
+    "boosters": []
+  },
+  {
+    "id": "A3b-089",
+    "localId": "089",
+    "name": "Sylveon ex",
+    "hp": 140,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Eevee",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "name": "Fairy Wind",
+        "damage": 70
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Star",
+    "boosters": []
+  },
+  {
+    "id": "A3b-090",
+    "localId": "090",
+    "name": "Dragonite ex",
+    "hp": 180,
+    "types": [
+      "Dragon"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Dragonair",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Lightning",
+          "Colorless"
+        ],
+        "name": "Giga Impact",
+        "effect": "During your next turn, this Pokémon can't attack.",
+        "damage": 180
+      }
+    ],
+    "weaknesses": [],
+    "retreat": 2,
+    "rarity": "Two Star",
+    "boosters": []
+  },
+  {
+    "id": "A3b-091",
+    "localId": "091",
+    "name": "Snorlax ex",
+    "hp": 160,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Flop-Down Punch",
+        "effect": "This Pokémon is now Asleep.",
+        "damage": 130
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 4,
+    "rarity": "Two Star",
+    "boosters": []
+  },
+  {
+    "id": "A3b-092",
+    "localId": "092",
+    "name": "Eevee ex",
+    "hp": 90,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Bite",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Three Star",
+    "boosters": []
+  },
+  {
+    "id": "A3b-093",
+    "localId": "093",
+    "name": "Pinsir",
+    "hp": 90,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "These Pokémon judge one another based on\npincers. Thicker, more impressive pincers make\nfor more popularity with the opposite gender.",
+    "attacks": [
+      {
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Guillotine Rush",
+        "effect": "Flip a coin until you get tails. This attack does 40 more damage for each heads.",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Shiny",
+    "boosters": []
+  },
+  {
+    "id": "A3b-094",
+    "localId": "094",
+    "name": "Lapras",
+    "hp": 100,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "A smart and kindhearted Pokémon,\nit glides across the surface of the sea while\nits beautiful song echoes around it.",
+    "attacks": [
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": "Hydro Pump",
+        "effect": "If this Pokémon has at least 3 extra {W} Energy attached, this attack does 70 more damage.",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Shiny",
+    "boosters": []
+  },
+  {
+    "id": "A3b-095",
+    "localId": "095",
+    "name": "Voltorb",
+    "hp": 60,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "It rolls to move. If the ground is uneven, a sudden\njolt from hitting a bump can cause it to explode.",
+    "attacks": [
+      {
+        "cost": [
+          "Lightning"
+        ],
+        "name": "Big Explosion",
+        "effect": "This Pokémon also does 10 damage to itself.",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Shiny",
+    "boosters": []
+  },
+  {
+    "id": "A3b-096",
+    "localId": "096",
+    "name": "Electrode",
+    "hp": 80,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Voltorb",
+    "description": "The more energy it charges up, the faster\nit gets. But this also makes it more likely\nto explode.",
+    "attacks": [
+      {
+        "cost": [
+          "Lightning"
+        ],
+        "name": "Rolling Attack",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Shiny",
+    "boosters": []
+  },
+  {
+    "id": "A3b-097",
+    "localId": "097",
+    "name": "Ralts",
+    "hp": 60,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "The horns on its head provide a strong power\nthat enables it to sense people's emotions.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Teleport",
+        "effect": "Switch this Pokémon with 1 of your Benched Pokémon."
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Shiny",
+    "boosters": []
+  },
+  {
+    "id": "A3b-098",
+    "localId": "098",
+    "name": "Kirlia",
+    "hp": 80,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Ralts",
+    "description": "It has a psychic power that enables it to distort\nthe space around it and see into the future.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Slap",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Shiny",
+    "boosters": []
+  },
+  {
+    "id": "A3b-099",
+    "localId": "099",
+    "name": "Gardevoir",
+    "hp": 110,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Kirlia",
+    "description": "To protect its Trainer, it will expend all its psychic\npower to create a small black hole.",
+    "attacks": [
+      {
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "name": "Psyshot",
+        "damage": 60
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Shiny",
+    "boosters": []
+  },
+  {
+    "id": "A3b-100",
+    "localId": "100",
+    "name": "Ekans",
+    "hp": 60,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "By dislocating its jaw, it can swallow prey larger\nthan itself. After a meal, it curls up and rests.",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness"
+        ],
+        "name": "Bite",
+        "damage": 20
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Shiny",
+    "boosters": []
+  },
+  {
+    "id": "A3b-101",
+    "localId": "101",
+    "name": "Arbok",
+    "hp": 100,
+    "types": [
+      "Darkness"
+    ],
+    "stage": "Stage1",
+    "evolveFrom": "Ekans",
+    "description": "The latest research has determined that there\nare over 20 possible arrangements of the\npatterns on its stomach.",
+    "attacks": [
+      {
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "name": "Corner",
+        "effect": "During your opponent's next turn, the Defending Pokémon can't retreat.",
+        "damage": 60
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "One Shiny",
+    "boosters": []
+  },
+  {
+    "id": "A3b-102",
+    "localId": "102",
+    "name": "Farfetch'd",
+    "hp": 60,
+    "types": [
+      "Colorless"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": "The stalk this Pokémon carries in its wings serves\nas a sword to cut down opponents. In a dire\nsituation, the stalk can also serve as food.",
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Leek Slap",
+        "damage": 40
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "One Shiny",
+    "boosters": []
+  },
+  {
+    "id": "A3b-103",
+    "localId": "103",
+    "name": "Moltres ex",
+    "hp": 140,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Fire"
+        ],
+        "name": "Inferno Dance",
+        "effect": "Flip 3 coins. Take an amount of {R} Energy from your Energy Zone equal to the number of heads and attach it to your Benched {R} Pokémon in any way you like."
+      },
+      {
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "name": "Heat Blast",
+        "damage": 70
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Shiny",
+    "boosters": []
+  },
+  {
+    "id": "A3b-104",
+    "localId": "104",
+    "name": "Articuno ex",
+    "hp": 140,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "name": "Ice Wing",
+        "damage": 40
+      },
+      {
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "name": "Blizzard",
+        "effect": "This attack also does 10 damage to each of your opponent's Benched Pokémon.",
+        "damage": 80
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 2,
+    "rarity": "Two Shiny",
+    "boosters": []
+  },
+  {
+    "id": "A3b-105",
+    "localId": "105",
+    "name": "Zapdos ex",
+    "hp": 130,
+    "types": [
+      "Lightning"
+    ],
+    "stage": "Basic",
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Lightning"
+        ],
+        "name": "Peck",
+        "damage": 20
+      },
+      {
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Lightning"
+        ],
+        "name": "Thundering Hurricane",
+        "effect": "Flip 4 coins. This attack does 50 damage for each heads.",
+        "damage": 50
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Shiny",
+    "boosters": []
+  },
+  {
+    "id": "A3b-106",
+    "localId": "106",
+    "name": "Gallade ex",
+    "hp": 170,
+    "types": [
+      "Fighting"
+    ],
+    "stage": "Stage2",
+    "evolveFrom": "Kirlia",
+    "description": null,
+    "attacks": [
+      {
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "name": "Energized Blade",
+        "effect": "This attack does 20 more damage for each Energy attached to your opponent's Active Pokémon.",
+        "damage": 70
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ],
+    "retreat": 1,
+    "rarity": "Two Shiny",
+    "boosters": []
+  },
+  {
+    "id": "A3b-107",
+    "localId": "107",
+    "name": "Eevee Bag",
+    "hp": null,
+    "types": null,
+    "stage": null,
+    "evolveFrom": null,
+    "description": null,
+    "attacks": [],
+    "weaknesses": [],
+    "rarity": "Crown",
+    "boosters": []
+  }
+]
